@@ -8,10 +8,10 @@ export function DemoBanner() {
   const other = state.key === "maya" ? "jordan" : "maya";
   const otherLabel = state.key === "maya" ? "Jordan (athlete)" : "Maya (creator)";
   return (
-    <div className="border-b border-border bg-primary-soft px-3 py-2 text-sm text-primary">
+    <div className="border-b border-border bg-surface px-3 py-2 text-sm text-ink">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2">
-        <p className="font-medium">
-          Demo mode · sample data
+        <p>
+          <span className="font-medium text-primary">Demo mode · sample data</span>
           <span className="ml-2 font-normal text-ink-muted">
             Viewing {state.profile.fullName} (@{state.profile.handle})
           </span>

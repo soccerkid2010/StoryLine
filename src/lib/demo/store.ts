@@ -23,8 +23,10 @@ export function getDemoSnapshot() {
   return ensureSnapshot();
 }
 
+const serverSnapshot = buildInitialState();
+
 export function getServerDemoSnapshot() {
-  return buildInitialState();
+  return serverSnapshot;
 }
 
 export function subscribeDemo(listener: () => void) {

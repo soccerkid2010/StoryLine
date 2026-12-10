@@ -40,9 +40,11 @@ export function PublicKitView({ handle }: { handle: string }) {
           <p className="text-ink-muted">@{persona.profile.handle}</p>
           <p className="mt-4 text-xl font-medium">{persona.story.oneLiner}</p>
           <p className="mt-4 leading-relaxed text-ink-muted">{persona.story.aboutMe}</p>
-          <p className="mt-8 text-sm">
-            Rates: <strong>{formatRateRange(rate)}</strong>
-          </p>
+          {persona.mediaKit.showRates ? (
+            <p className="mt-8 text-sm">
+              Rates: <strong>{formatRateRange(rate)}</strong>
+            </p>
+          ) : null}
           <p className="mt-2 text-sm">Contact: {persona.mediaKit.contactEmail}</p>
         </article>
       </div>

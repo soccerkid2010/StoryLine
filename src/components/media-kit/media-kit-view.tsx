@@ -93,6 +93,19 @@ export function MediaKitView() {
               />
               Publish public kit
             </label>
+            <label className="flex items-center gap-2 text-sm">
+              <input
+                type="checkbox"
+                checked={state.mediaKit.showRates}
+                onChange={(e) =>
+                  setState((prev) => ({
+                    ...prev,
+                    mediaKit: { ...prev.mediaKit, showRates: e.target.checked },
+                  }))
+                }
+              />
+              Show rates on kit
+            </label>
           </section>
           <section className="slab-3d slab-float space-y-3 p-5">
             <h2 className="text-lg font-semibold">Rate calculator</h2>
@@ -166,7 +179,13 @@ export function MediaKitView() {
               </p>
             </div>
           ) : null}
-          <p className="mt-6 text-sm">Rates: <strong>{formatRateRange(rate)}</strong></p>
+          {state.mediaKit.showRates ? (
+            <p className="mt-6 text-sm">
+              Rates: <strong>{formatRateRange(rate)}</strong>
+            </p>
+          ) : (
+            <p className="mt-6 text-sm text-ink-muted">Rates hidden on public kit</p>
+          )}
           <p className="mt-2 text-sm">Contact: {state.mediaKit.contactEmail}</p>
         </section>
       </div>

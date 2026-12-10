@@ -148,271 +148,271 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i1",
         "generationId": "m-g1",
-        "title": "Idea 1: 12-min session",
-        "hook": "Hook 1 for busy beginners",
+        "title": "Night-shift reset in 12 minutes",
+        "hook": "I finish work at 7am and still train.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Clock-out hook",
+          "12-min circuit",
+          "Save for tomorrow"
         ],
-        "caption": "Hook 1 for busy beginners Save this for later.",
+        "caption": "Night shift? You still have twelve minutes. Save this.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#BusyBeginner",
+          "#12MinWorkout",
+          "#NightShift",
+          "#NoGym",
+          "#MayaMoves",
+          "#HabitOverHype",
+          "#ApartmentWorkout",
+          "#FitnessTok",
+          "#BeginnerFriendly",
+          "#AustinFitness"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Origin story + short-session pillar",
         "saved": true
       },
       {
         "id": "m-i2",
         "generationId": "m-g1",
-        "title": "Idea 2: 12-min session",
-        "hook": "Hook 2 for busy beginners",
+        "title": "Apartment living-room circuit",
+        "hook": "No gym. No excuses. One mat.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Show small space",
+          "3 moves",
+          "Finisher"
         ],
-        "caption": "Hook 2 for busy beginners Save this for later.",
+        "caption": "Living room only. Three moves. Twelve minutes.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#ApartmentWorkout",
+          "#NoGymRequired",
+          "#12MinWorkout",
+          "#BusyBeginner",
+          "#MayaMoves",
+          "#HomeFitness",
+          "#MicroWorkout",
+          "#Consistency",
+          "#FitnessTok",
+          "#Beginners"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "No-gym value + beginner audience",
         "saved": true
       },
       {
         "id": "m-i3",
         "generationId": "m-g1",
-        "title": "Idea 3: 12-min session",
-        "hook": "Hook 3 for busy beginners",
+        "title": "Busy calendar = shorter plan",
+        "hook": "If your plan needs an hour, you will skip it.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Calendar fail",
+          "12-min fix",
+          "Challenge CTA"
         ],
-        "caption": "Hook 3 for busy beginners Save this for later.",
+        "caption": "Stop planning workouts you will skip. Try twelve.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#TimePoor",
+          "#12MinWorkout",
+          "#HabitBuilding",
+          "#BusyBeginner",
+          "#MayaMoves",
+          "#FitnessTips",
+          "#WorkoutTok",
+          "#NoGuilt",
+          "#Consistency",
+          "#AustinTX"
         ],
-        "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "format": "Reel",
+        "whyItFits": "Pain point: no time",
         "saved": true
       },
       {
         "id": "m-i4",
         "generationId": "m-g1",
-        "title": "Idea 4: 12-min session",
-        "hook": "Hook 4 for busy beginners",
+        "title": "Nurse tip: warm-up that fits scrubs life",
+        "hook": "What I learned leaving night shifts.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Hospital habit",
+          "Transfer to home",
+          "Demo"
         ],
-        "caption": "Hook 4 for busy beginners Save this for later.",
+        "caption": "Hospital habits that still work at home.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#NurseLife",
+          "#NightShift",
+          "#12MinWorkout",
+          "#MayaMoves",
+          "#HealthTok",
+          "#BeginnerFriendly",
+          "#PracticalFitness",
+          "#Wellness",
+          "#Habit",
+          "#Austin"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Nurse credibility proof",
         "saved": false
       },
       {
         "id": "m-i5",
         "generationId": "m-g1",
-        "title": "Idea 5: 12-min session",
-        "hook": "Hook 5 for busy beginners",
+        "title": "Beginner form check: squat",
+        "hook": "If your knees cave, pause here.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Common mistake",
+          "Cue",
+          "3 reps"
         ],
-        "caption": "Hook 5 for busy beginners Save this for later.",
+        "caption": "Knees cave? Fix this cue before you load.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#FormCheck",
+          "#SquatTips",
+          "#BusyBeginner",
+          "#MayaMoves",
+          "#FitnessEducation",
+          "#BeginnerFriendly",
+          "#12MinWorkout",
+          "#NoGym",
+          "#StrengthBasics",
+          "#FitTok"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Beginner-first teaching",
         "saved": false
       },
       {
         "id": "m-i6",
         "generationId": "m-g1",
-        "title": "Idea 6: 12-min session",
-        "hook": "Hook 6 for busy beginners",
+        "title": "Post-shift hydration myth",
+        "hook": "Coffee is not a recovery plan.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Bad habit",
+          "Swap",
+          "CTA"
         ],
-        "caption": "Hook 6 for busy beginners Save this for later.",
+        "caption": "Swap the third coffee for this recovery habit.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#Recovery",
+          "#Hydration",
+          "#NightShift",
+          "#MayaMoves",
+          "#WellnessTok",
+          "#BusyBeginner",
+          "#HabitOverHype",
+          "#FitnessTips",
+          "#AustinFitness",
+          "#Creator"
         ],
-        "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "format": "Carousel",
+        "whyItFits": "Wellness brand-fit categories",
         "saved": false
       },
       {
         "id": "m-i7",
         "generationId": "m-g1",
-        "title": "Idea 7: 12-min session",
-        "hook": "Hook 7 for busy beginners",
+        "title": "Three moves for desk days",
+        "hook": "Sitting 8 hours? Stand for twelve minutes.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Desk pain",
+          "Standing circuit",
+          "Save"
         ],
-        "caption": "Hook 7 for busy beginners Save this for later.",
+        "caption": "Desk day antidote: twelve standing minutes.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#DeskWorkout",
+          "#OfficeFitness",
+          "#12MinWorkout",
+          "#BusyBeginner",
+          "#MayaMoves",
+          "#Mobility",
+          "#NoGym",
+          "#WorkFromHome",
+          "#Habit",
+          "#FitTok"
         ],
-        "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "format": "Reel",
+        "whyItFits": "Working professionals audience",
         "saved": false
       },
       {
         "id": "m-i8",
         "generationId": "m-g1",
-        "title": "Idea 8: 12-min session",
-        "hook": "Hook 8 for busy beginners",
+        "title": "Consistency streak tracker",
+        "hook": "Miss a day? Restart in twelve minutes.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Guilt myth",
+          "Tiny restart",
+          "Streak CTA"
         ],
-        "caption": "Hook 8 for busy beginners Save this for later.",
+        "caption": "Missed yesterday? Restart today in twelve.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#Consistency",
+          "#HabitTracker",
+          "#BusyBeginner",
+          "#MayaMoves",
+          "#NoGuilt",
+          "#12MinWorkout",
+          "#FitnessMotivation",
+          "#Beginners",
+          "#Austin",
+          "#TikTokFitness"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Consistency over intensity value",
         "saved": false
       },
       {
         "id": "m-i9",
         "generationId": "m-g1",
-        "title": "Idea 9: 12-min session",
-        "hook": "Hook 9 for busy beginners",
+        "title": "Brand day: activewear that moves",
+        "hook": "What I wear when I train in an apartment.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Fit check",
+          "Why it works",
+          "Honest note"
         ],
-        "caption": "Hook 9 for busy beginners Save this for later.",
+        "caption": "Apartment training kit — what actually moves with me.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#Activewear",
+          "#FitCheck",
+          "#MayaMoves",
+          "#12MinWorkout",
+          "#CreatorCollab",
+          "#BusyBeginner",
+          "#NoGym",
+          "#AustinCreator",
+          "#FitnessTok",
+          "#HonestReview"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Activewear brand-fit",
         "saved": false
       },
       {
         "id": "m-i10",
         "generationId": "m-g1",
-        "title": "Idea 10: 12-min session",
-        "hook": "Hook 10 for busy beginners",
+        "title": "Sunday prep: 12-min menu",
+        "hook": "Plan three short sessions, not a perfect week.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Sunday board",
+          "3 slots",
+          "Encourage"
         ],
-        "caption": "Hook 10 for busy beginners Save this for later.",
+        "caption": "Sunday plan: three twelve-minute sessions. That is enough.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#SundayPrep",
+          "#WeeklyPlan",
+          "#12MinWorkout",
+          "#BusyBeginner",
+          "#MayaMoves",
+          "#HabitBuilding",
+          "#FitnessTok",
+          "#BeginnerFriendly",
+          "#Consistency",
+          "#NoGym"
         ],
-        "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "format": "Carousel",
+        "whyItFits": "Habit framing for beginners",
         "saved": false
       }
     ],
@@ -420,7 +420,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Gymshark",
         "category": "Activewear",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Beginner-first activewear fits apartment circuits and 18k micro audience.",
         "dealType": "paid",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -428,7 +428,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Whoop",
         "category": "Wellness",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Recovery story after night shifts pairs cleanly with wearable coaching.",
         "dealType": "gifted",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -436,7 +436,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Liquid I.V.",
         "category": "Activewear",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Hydration after shifts is a weekly content pillar for busy beginners.",
         "dealType": "affiliate",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -444,7 +444,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Nike Training Club",
         "category": "Wellness",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Short guided sessions match the 12-minute habit promise.",
         "dealType": "ambassador",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -452,7 +452,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Therabody",
         "category": "Activewear",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Recovery tools for nurses and desk workers — soft paid entry.",
         "dealType": "paid",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -460,7 +460,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Olipop",
         "category": "Wellness",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Low-hype wellness drink for creators who skip crash diets.",
         "dealType": "gifted",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -468,7 +468,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Ritual",
         "category": "Activewear",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Practical daily wellness for working professionals in the audience.",
         "dealType": "affiliate",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -476,7 +476,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Alo Moves",
         "category": "Wellness",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "App workouts for no-gym beginners align with signature content.",
         "dealType": "ambassador",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -484,7 +484,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Local physio",
         "category": "Activewear",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Austin clinic partnership for form checks and gifted sessions.",
         "dealType": "paid",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -492,7 +492,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Lululemon",
         "category": "Wellness",
-        "whyMatch": "Matches brandFit + beginner audience",
+        "whyMatch": "Premium activewear for living-room training — ambassador track.",
         "dealType": "gifted",
         "sizeFit": "Micro",
         "contactHint": "Research creator portal"
@@ -751,217 +751,217 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i1",
         "generationId": "j-g1",
-        "title": "Hoops idea 1",
-        "hook": "Film cue 1",
+        "title": "Film does not lie: closeout footwork",
+        "hook": "Watch my left foot on this closeout.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Clip",
+          "Mistake",
+          "Fix"
         ],
-        "caption": "Film cue 1 Save this for later.",
+        "caption": "Film does not lie. Left foot on the closeout.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#FilmSession",
+          "#Basketball",
+          "#NIL",
+          "#JordanReyes",
+          "#HoopsTok",
+          "#Footwork",
+          "#HighSchoolHoops",
+          "#Process",
+          "#SanAntonio",
+          "#BasketballTips"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Film breakdown signature content",
         "saved": true
       },
       {
         "id": "j-i2",
         "generationId": "j-g1",
-        "title": "Hoops idea 2",
-        "hook": "Film cue 2",
+        "title": "Handle drill: two-ball chaos",
+        "hook": "If you can keep both alive, game pace feels slow.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Setup",
+          "30s drill",
+          "Challenge"
         ],
-        "caption": "Film cue 2 Save this for later.",
+        "caption": "Two-ball chaos. Thirty seconds. Tag a teammate.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#HandleDrills",
+          "#BasketballTraining",
+          "#NIL",
+          "#JordanReyes",
+          "#BallHandling",
+          "#Hoops",
+          "#ProcessOverHype",
+          "#SAHoops",
+          "#Athlete",
+          "#TikTokSports"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Handle drills content pillar",
         "saved": true
       },
       {
         "id": "j-i3",
         "generationId": "j-g1",
-        "title": "Hoops idea 3",
-        "hook": "Film cue 3",
+        "title": "Community court: pay it forward",
+        "hook": "Same court. Different kids every summer.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Court open",
+          "Drill share",
+          "Invite"
         ],
-        "caption": "Film cue 3 Save this for later.",
+        "caption": "Community court reps. Come get better with us.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#CommunityCourts",
+          "#PayItForward",
+          "#Basketball",
+          "#NIL",
+          "#JordanReyes",
+          "#SanAntonio",
+          "#YouthSports",
+          "#HoopsCulture",
+          "#AthleteCreator",
+          "#Local"
         ],
-        "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
-        "saved": false
+        "format": "Reel",
+        "whyItFits": "Community courts signature",
+        "saved": true
       },
       {
         "id": "j-i4",
         "generationId": "j-g1",
-        "title": "Hoops idea 4",
-        "hook": "Film cue 4",
+        "title": "Stats vs film: 42% three",
+        "hook": "The percentage is nice. The form is the work.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Stat card",
+          "Form cue",
+          "Rep"
         ],
-        "caption": "Film cue 4 Save this for later.",
+        "caption": "42% from three starts with form, not luck.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#ThreePoint",
+          "#FilmSession",
+          "#Basketball",
+          "#NIL",
+          "#JordanReyes",
+          "#HoopsTok",
+          "#ShootingForm",
+          "#Process",
+          "#Athlete",
+          "#HighSchoolBB"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Proof points + film teaching",
         "saved": false
       },
       {
         "id": "j-i5",
         "generationId": "j-g1",
-        "title": "Hoops idea 5",
-        "hook": "Film cue 5",
+        "title": "Pre-game fuel without the hype",
+        "hook": "What I actually eat before tip.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Plate",
+          "Why",
+          "Avoid claim"
         ],
-        "caption": "Film cue 5 Save this for later.",
+        "caption": "Pre-game fuel. No miracle claims — just what works.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#AthleteNutrition",
+          "#PreGame",
+          "#NIL",
+          "#JordanReyes",
+          "#BasketballLife",
+          "#SportsNutrition",
+          "#Process",
+          "#SAHoops",
+          "#Honest",
+          "#AthleteCreator"
         ],
-        "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "format": "Carousel",
+        "whyItFits": "Nutrition brand-fit, avoids overclaim",
         "saved": false
       },
       {
         "id": "j-i6",
         "generationId": "j-g1",
-        "title": "Hoops idea 6",
-        "hook": "Film cue 6",
+        "title": "Local shop spotlight",
+        "hook": "Support that kept our summer league running.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Shop intro",
+          "Why local",
+          "Thank"
         ],
-        "caption": "Film cue 6 Save this for later.",
+        "caption": "Local partners make summer league possible.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#LocalBusiness",
+          "#NIL",
+          "#SanAntonio",
+          "#JordanReyes",
+          "#Community",
+          "#Hoops",
+          "#Athlete",
+          "#SupportLocal",
+          "#Basketball",
+          "#Creator"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Local businesses brand-fit",
         "saved": false
       },
       {
         "id": "j-i7",
         "generationId": "j-g1",
-        "title": "Hoops idea 7",
-        "hook": "Film cue 7",
+        "title": "Gear check: shoes that survive courts",
+        "hook": "Outdoor concrete is ruthless.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Wear test",
+          "Grip",
+          "Honest"
         ],
-        "caption": "Film cue 7 Save this for later.",
+        "caption": "Outdoor courts destroy shoes. Here is what held up.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#HoopsGear",
+          "#BasketballShoes",
+          "#NIL",
+          "#JordanReyes",
+          "#SportsGear",
+          "#HonestReview",
+          "#SAHoops",
+          "#AthleteCreator",
+          "#Basketball",
+          "#Process"
         ],
-        "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "format": "Reel",
+        "whyItFits": "Sports gear category",
         "saved": false
       },
       {
         "id": "j-i8",
         "generationId": "j-g1",
-        "title": "Hoops idea 8",
-        "hook": "Film cue 8",
+        "title": "Summer league MVP mindset",
+        "hook": "MVP is a week of boring habits.",
         "outline": [
-          "Hook beat",
-          "Value beat",
-          "CTA beat"
+          "Habit list",
+          "Film",
+          "Rest"
         ],
-        "caption": "Film cue 8 Save this for later.",
+        "caption": "Summer league MVP was boring habits stacked.",
         "hashtags": [
-          "#fit1",
-          "#fit2",
-          "#fit3",
-          "#fit4",
-          "#fit5",
-          "#fit6",
-          "#fit7",
-          "#fit8",
-          "#fit9",
-          "#fit10"
+          "#SummerLeague",
+          "#MVP",
+          "#NIL",
+          "#JordanReyes",
+          "#ProcessOverHype",
+          "#Basketball",
+          "#HoopsTok",
+          "#Athlete",
+          "#Mindset",
+          "#SanAntonio"
         ],
         "format": "TikTok video",
-        "whyItFits": "Fits story pillars",
+        "whyItFits": "Achievement proof + humble voice",
         "saved": false
       }
     ],
@@ -969,7 +969,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Local sporting goods",
         "category": "Local/sports",
-        "whyMatch": "Local NIL + athlete fit",
+        "whyMatch": "Local NIL partner already in community-court orbit.",
         "dealType": "gifted",
         "sizeFit": "Starter/local",
         "contactHint": "Owner DM / research"
@@ -977,7 +977,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Smoothie shop",
         "category": "Local/sports",
-        "whyMatch": "Local NIL + athlete fit",
+        "whyMatch": "Neighborhood fuel content with guardian-safe messaging.",
         "dealType": "paid",
         "sizeFit": "Starter/local",
         "contactHint": "Owner DM / research"
@@ -985,7 +985,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Under Armour",
         "category": "Local/sports",
-        "whyMatch": "Local NIL + athlete fit",
+        "whyMatch": "Sports gear reviews from outdoor court wear-tests.",
         "dealType": "affiliate",
         "sizeFit": "Starter/local",
         "contactHint": "Owner DM / research"
@@ -993,7 +993,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Gatorade",
         "category": "Local/sports",
-        "whyMatch": "Local NIL + athlete fit",
+        "whyMatch": "Pre-game fuel content without alcohol/gambling conflicts.",
         "dealType": "gifted",
         "sizeFit": "Starter/local",
         "contactHint": "Owner DM / research"
@@ -1001,7 +1001,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "HomeCourt",
         "category": "Local/sports",
-        "whyMatch": "Local NIL + athlete fit",
+        "whyMatch": "Training app that fits film + drill teaching style.",
         "dealType": "gifted",
         "sizeFit": "Starter/local",
         "contactHint": "Owner DM / research"
@@ -1009,7 +1009,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Youth league",
         "category": "Local/sports",
-        "whyMatch": "Local NIL + athlete fit",
+        "whyMatch": "Camp/clinic ambassador angle for community courts.",
         "dealType": "paid",
         "sizeFit": "Starter/local",
         "contactHint": "Owner DM / research"
@@ -1017,7 +1017,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Shoe reseller",
         "category": "Local/sports",
-        "whyMatch": "Local NIL + athlete fit",
+        "whyMatch": "Outdoor court wear-tests for honest gear content.",
         "dealType": "affiliate",
         "sizeFit": "Starter/local",
         "contactHint": "Owner DM / research"
@@ -1025,7 +1025,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "brand": "Protein bar",
         "category": "Local/sports",
-        "whyMatch": "Local NIL + athlete fit",
+        "whyMatch": "Nutrition fit without alcohol/gambling conflicts.",
         "dealType": "gifted",
         "sizeFit": "Starter/local",
         "contactHint": "Owner DM / research"

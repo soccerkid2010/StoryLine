@@ -52,6 +52,12 @@ export default function PricingPage() {
                     </li>
                   );
                 })}
+                <li className="flex justify-between gap-2">
+                  <span className="text-ink-muted">Media kit</span>
+                  <span className="font-mono text-xs">
+                    {plan === "free" ? "Watermarked" : "Clean + rates"}
+                  </span>
+                </li>
               </ul>
               <Link href={plan === "free" ? "/dashboard" : "/signup"} className="mt-8 block">
                 <Button className="w-full" variant={plan === "pro" ? "primary" : "outline"}>
