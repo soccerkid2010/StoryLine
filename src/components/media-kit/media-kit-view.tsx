@@ -1,0 +1,175 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { PageHeader } from "@/components/layout/page-header";
+import { Button } from "@/components/ui/button";
+import { Input, Label } from "@/components/ui/input";
+import { useDemo } from "@/components/demo/demo-provider";
+import { NilNotice } from "@/components/nil-notice";
+import { calculateRate, formatRateRange, type Deliverable } from "@/lib/rates";
+import { demoAiDelayMs } from "@/lib/demo/is-demo";
+
+const DELIVERABLES: { id: Deliverable; label: string }[] = [
+  { id: "ig_post", label: "Instagram post" },
+  { id: "ig_reel", label: "Instagram reel" },
+  { id: "tiktok_video", label: "TikTok video" },
+  { id: "yt_integration", label: "YouTube integration" },
+  { id: "yt_short", label: "YouTube Short" },
+  { id: "x_post", label: "X post" },
+  { id: "appearance", label: "Appearance / local" },
+];
+
+export function MediaKitView() {
+  const { ready, state, setState } = useDemo();
+  const [deliverable, setDeliverable] = useState<Deliverable>(
+    state.profile.platform === "tiktok" ? "tiktok_video" : "ig_reel",
+  );
+  const [explain, setExplain] = useState<string | null>(null);
+  const rate = useMemo(
+    () =>
+      calculateRate({
+        followers: state.profile.followers,
+        engagementRate: state.profile.engagementRate,
+        deliverable,
+        isAthlete: state.profile.userType === "athlete",
+        includeUsageRightsNote: true,
+      }),
+    [state.profile, deliverable],
+  );
+
+  if (!ready) return <p className="text-ink-muted">Loading…</p>;
+
+  return (
+    <>
+      <PageHeader
+        eyebrow="Media kit"
+        title="Shareable proof"
+        accent="of your brand"
+        description="Confirmed fields only on the public page."
+        action={
+          <div className="flex flex-wrap gap-2">
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() =>
+                navigator.clipboard.writeText(`${window.location.origin}/kit/${state.profile.handle}`)
+              }
+            >
+              Copy link
+            </Button>
+            <Button size="sm" variant="secondary" onClick={() => window.print()}>
+              Print / PDF
+            </Button>
+          </div>
+        }
+      />
+      {state.profile.userType === "athlete" ? (
+        <div className="mb-6">
+          <NilNotice isMinor={state.profile.isMinor} />
+        </div>
+      ) : null}
+      <div className="grid gap-6 lg:grid-cols-2">
+        <div className="space-y-4">
+          <section className="slab-3d slab-float space-y-3 p-5">
+            <h2 className="text-lg font-semibold">Editor</h2>
+            <div>
+              <Label htmlFor="email">Contact email</Label>
+              <Input
+                id="email"
+                value={state.mediaKit.contactEmail}
+                onChange={(e) =>
+                  setState((prev) => ({
+                    ...prev,
+                    mediaKit: { ...prev.mediaKit, contactEmail: e.target.value },
+                  }))
+                }
+              />
+            </div>
+            <label className="flex items-center gap-2 text-sm">
+              <input
+                type="checkbox"
+                checked={state.mediaKitPublic}
+                onChange={(e) => setState((prev) => ({ ...prev, mediaKitPublic: e.target.checked }))}
+              />
+              Publish public kit
+            </label>
+          </section>
+          <section className="slab-3d slab-float space-y-3 p-5">
+            <h2 className="text-lg font-semibold">Rate calculator</h2>
+            <div>
+              <Label htmlFor="deliv">Deliverable</Label>
+              <select
+                id="deliv"
+                className="h-11 w-full rounded-xl border border-border-strong bg-surface-raised px-3 text-sm"
+                value={deliverable}
+                onChange={(e) => setDeliverable(e.target.value as Deliverable)}
+              >
+                {DELIVERABLES.map((d) => (
+                  <option key={d.id} value={d.id}>
+                    {d.label}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <p className="text-2xl font-semibold">{formatRateRange(rate)}</p>
+            <p className="text-sm text-ink-muted">{rate.explanation}</p>
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={async () => {
+                await new Promise((r) => setTimeout(r, demoAiDelayMs()));
+                setExplain(`${rate.explanation} ${rate.notes.join(" ")}`);
+              }}
+            >
+              Explain this with AI
+            </Button>
+            {explain ? <p className="text-sm text-ink-muted">{explain}</p> : null}
+          </section>
+        </div>
+        <section className="slab-3d slab-float relative overflow-hidden p-6">
+          {state.profile.plan === "free" ? (
+            <p className="pointer-events-none absolute inset-0 flex items-center justify-center rotate-[-24deg] text-4xl font-semibold text-ink/5">
+              Storyline Free
+            </p>
+          ) : null}
+          <p className="font-label text-[11px] text-primary">Preview</p>
+          <h2 className="mt-2 text-3xl font-semibold">{state.profile.fullName}</h2>
+          <p className="text-ink-muted">@{state.profile.handle}</p>
+          <p className="mt-4 text-xl font-medium">
+            {state.storyConfirmed ? state.story.oneLiner : "Confirm your story to publish."}
+          </p>
+          <p className="mt-4 text-sm leading-relaxed text-ink-muted">
+            {state.storyConfirmed ? state.story.aboutMe : "…"}
+          </p>
+          <div className="mt-6 grid grid-cols-3 gap-3 text-center">
+            {[
+              ["Followers", state.profile.followers],
+              ["Avg views", state.profile.avgViews],
+              ["Engagement", `${state.profile.engagementRate}%`],
+            ].map(([label, val]) => (
+              <div key={String(label)} className="rounded-xl bg-canvas p-3">
+                <p className="font-mono text-xs text-ink-faint">{label}</p>
+                <p className="text-lg font-semibold">
+                  {typeof val === "number" ? val.toLocaleString() : val}
+                </p>
+              </div>
+            ))}
+          </div>
+          {state.mediaKit.sportsProfile ? (
+            <div className="mt-6 rounded-xl border border-border p-4">
+              <p className="font-label text-[11px] text-ink-faint">Sports profile</p>
+              <p className="mt-1 font-medium">
+                {state.mediaKit.sportsProfile.position} · {state.mediaKit.sportsProfile.team}
+              </p>
+              <p className="mt-2 text-sm text-ink-muted">
+                {state.mediaKit.sportsProfile.stats.join(" · ")}
+              </p>
+            </div>
+          ) : null}
+          <p className="mt-6 text-sm">Rates: <strong>{formatRateRange(rate)}</strong></p>
+          <p className="mt-2 text-sm">Contact: {state.mediaKit.contactEmail}</p>
+        </section>
+      </div>
+    </>
+  );
+}
