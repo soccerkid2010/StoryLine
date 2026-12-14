@@ -78,7 +78,7 @@ export function IdeasView() {
           </div>
         </div>
         <p className="text-sm">{idea.caption}</p>
-        <p className="text-xs text-primary">{idea.hashtags.join(" ")}</p>
+        <p className="text-xs text-accent">{idea.hashtags.join(" ")}</p>
       </article>
     );
   }

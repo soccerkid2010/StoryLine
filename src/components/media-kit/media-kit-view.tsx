@@ -145,7 +145,7 @@ export function MediaKitView() {
               Storyline Free
             </p>
           ) : null}
-          <p className="font-label text-[11px] text-primary">Preview</p>
+          <p className="font-label text-[11px] text-accent">Preview</p>
           <h2 className="mt-2 text-3xl font-semibold">{state.profile.fullName}</h2>
           <p className="text-ink-muted">@{state.profile.handle}</p>
           <p className="mt-4 text-xl font-medium">

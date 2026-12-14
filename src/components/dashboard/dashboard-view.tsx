@@ -50,7 +50,7 @@ export function DashboardView() {
         </div>
       ) : null}
       <section className="slab-3d slab-pop mb-6 p-6">
-        <p className="font-label text-[11px] text-primary">Next best action</p>
+        <p className="font-label text-[11px] text-accent">Next best action</p>
         <h2 className="mt-2 text-2xl font-semibold">{nba.title}</h2>
         <div className="mt-4">
           <Link href={nba.href}>

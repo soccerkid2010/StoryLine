@@ -24,7 +24,7 @@ export function PageHeader({
     >
       <div className="max-w-2xl space-y-2">
         {eyebrow ? (
-          <p className="font-label text-[11px] text-primary">{eyebrow}</p>
+          <p className="font-label text-[11px] text-accent">{eyebrow}</p>
         ) : null}
         <h1 className="text-3xl font-semibold tracking-tight text-ink md:text-4xl">
           {title}

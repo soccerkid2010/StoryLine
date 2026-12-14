@@ -33,7 +33,7 @@ export default function PricingPage() {
                   : "slab-3d slab-float float-rise screen-pop-far p-6 md:p-8"
               }
             >
-              <p className="font-label text-[11px] uppercase text-primary">{plan}</p>
+              <p className="font-label text-[11px] uppercase text-accent">{plan}</p>
               <p className="mt-2 text-3xl font-semibold">
                 {plan === "free" ? "$0" : `$${PRO_PRICE_USD}`}
                 <span className="text-base font-normal text-ink-muted">

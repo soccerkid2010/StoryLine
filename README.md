@@ -17,7 +17,7 @@ Demo personas: **Maya Moves** (creator) and **Jordan Reyes** (athlete). Switch f
 
 ## Palette
 
-Cool mineral canvas + ink text. **Signal teal** only on primary CTAs, active nav, and focus rings. Rose for alerts. 3D bezel / floating slabs kept.
+Cream canvas and raised surfaces. **Cool blue** on primary CTAs, active nav, and focus rings. Crimson/burgundy only on section labels, alerts, and small accents. 3D bezel / floating slabs kept.
 
 ## Scripts
 

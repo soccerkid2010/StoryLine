@@ -50,7 +50,7 @@ export default function LandingPage() {
       <main>
         <section className="scene-3d relative mx-auto max-w-6xl px-4 pb-20 pt-8 md:px-8 md:pb-28 md:pt-12">
           <div className="relative z-10 max-w-2xl rise-in">
-            <p className="font-label text-[11px] text-primary">Your story, turned into deals</p>
+            <p className="font-label text-[11px] text-accent">Your story, turned into deals</p>
             <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-tight text-ink md:text-6xl">
               Know your story. Grow your audience.{" "}
               <span className="font-display text-ink-muted">Land the deal.</span>
@@ -73,7 +73,7 @@ export default function LandingPage() {
           <div className="relative z-0 mt-10 md:mt-12">
             <ScreenStage withStand className="rise-in-lift rise-in-delay-1 mx-auto max-w-4xl">
               <div className="relative pb-28 md:min-h-[16rem] md:pb-36">
-                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(204,251,241,0.55),transparent_70%)]" />
+                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(228,238,248,0.7),transparent_70%)]" />
                 <p className="relative font-label text-[10px] text-ink-faint">Live preview · Storyline</p>
                 <p className="relative mt-2 max-w-md text-sm text-ink-muted md:text-base">
                   Brand story, ideas, and deal drafts float forward from the screen — ready to copy, never auto-sent.
@@ -98,7 +98,7 @@ export default function LandingPage() {
                 </TiltCard>
                 <TiltCard pop="near" className="rise-in rise-in-delay-2 pointer-events-auto md:-translate-y-6">
                   <div className="slab-3d slab-pop p-4 md:p-5">
-                    <p className="font-label text-[11px] text-primary">Idea</p>
+                    <p className="font-label text-[11px] text-accent">Idea</p>
                     <p className="mt-2 text-sm font-medium md:text-base">{example.ideas[0]?.title}</p>
                     <p className="mt-1 line-clamp-2 text-sm text-ink-muted">{example.ideas[0]?.hook}</p>
                   </div>
@@ -138,7 +138,7 @@ export default function LandingPage() {
             </div>
             <TiltCard pop="mid" className="mt-8">
               <div className="slab-3d slab-float p-6 md:p-8">
-                <p className="font-label text-[11px] text-primary">Example · @{example.profile.handle}</p>
+                <p className="font-label text-[11px] text-accent">Example · @{example.profile.handle}</p>
                 <p className="mt-2 text-2xl font-semibold">{example.profile.fullName}</p>
                 <p className="mt-2 max-w-2xl text-ink-muted">{example.story.aboutMe}</p>
               </div>
@@ -159,7 +159,7 @@ export default function LandingPage() {
               <li key={s.n}>
                 <TiltCard pop={i === 1 ? "near" : "mid"}>
                   <div className="slab-3d slab-float float-rise h-full p-5">
-                    <p className="font-mono text-xs text-primary">{s.n}</p>
+                    <p className="font-mono text-xs text-accent">{s.n}</p>
                     <h3 className="mt-2 text-xl font-semibold">{s.t}</h3>
                     <p className="mt-2 text-sm text-ink-muted">{s.d}</p>
                   </div>
@@ -169,7 +169,7 @@ export default function LandingPage() {
           </ol>
         </section>
 
-        <section className="bg-primary-soft/40 py-16">
+        <section className="bg-surface py-16">
           <div className="mx-auto max-w-6xl px-4 md:px-8">
             <h2 className="text-3xl font-semibold">Simple pricing</h2>
             <p className="mt-2 text-ink-muted">Free to start. Pro is $10/mo.</p>

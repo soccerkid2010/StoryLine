@@ -11,7 +11,7 @@ export function DemoBanner() {
     <div className="border-b border-border bg-surface px-3 py-2 text-sm text-ink">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2">
         <p>
-          <span className="font-medium text-primary">Demo mode · sample data</span>
+          <span className="font-medium text-accent">Demo mode · sample data</span>
           <span className="ml-2 font-normal text-ink-muted">
             Viewing {state.profile.fullName} (@{state.profile.handle})
           </span>
