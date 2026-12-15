@@ -2,6 +2,7 @@
 
 import { PageHeader } from "@/components/layout/page-header";
 import { Button } from "@/components/ui/button";
+import { AccentChip, AccentDot, ProgressBar } from "@/components/ui/accents";
 import { useDemo } from "@/components/demo/demo-provider";
 import { PLAN_LIMITS, PRO_PRICE_USD, usageLabel, type UsageKind } from "@/lib/plans";
 
@@ -21,7 +22,13 @@ export function BillingView() {
       />
       <div className="grid gap-6 md:grid-cols-2">
         <section className="slab-3d slab-float space-y-3 p-5">
-          <p className="font-label text-[11px] text-ink-faint">Current plan</p>
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+              <AccentDot />
+              Current plan
+            </p>
+            <AccentChip>{state.profile.plan}</AccentChip>
+          </div>
           <h2 className="text-2xl font-semibold capitalize">
             {state.profile.plan}
             {state.profile.plan === "pro" ? (
@@ -43,17 +50,23 @@ export function BillingView() {
           </Button>
         </section>
         <section className="slab-3d slab-float p-5">
-          <p className="font-label text-[11px] text-ink-faint">Usage this period</p>
-          <ul className="mt-3 space-y-2 text-sm">
+          <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+            <AccentDot />
+            Usage this period
+          </p>
+          <ul className="mt-3 space-y-3 text-sm">
             {KINDS.map((k) => {
               const limit = PLAN_LIMITS[state.profile.plan][k];
               const used = state.usage[k] ?? 0;
               return (
-                <li key={k} className="flex justify-between gap-2">
-                  <span>{usageLabel(k)}</span>
-                  <span className="font-mono text-xs">
-                    {used} / {limit === "unlimited" ? "∞" : limit}
-                  </span>
+                <li key={k} className="space-y-1.5">
+                  <div className="flex justify-between gap-2">
+                    <span>{usageLabel(k)}</span>
+                    <span className="font-mono text-xs text-primary">
+                      {used} / {limit === "unlimited" ? "∞" : limit}
+                    </span>
+                  </div>
+                  <ProgressBar value={used} max={limit} />
                 </li>
               );
             })}

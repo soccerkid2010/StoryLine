@@ -39,6 +39,10 @@ export function AppScreenTray({
         className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-white/90 to-transparent md:inset-x-10"
         aria-hidden
       />
+      <div
+        className="pointer-events-none absolute left-6 top-3 h-1.5 w-1.5 rounded-full bg-accent md:left-8"
+        aria-hidden
+      />
       {children}
     </div>
   );

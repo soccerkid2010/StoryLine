@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input, Label, Textarea } from "@/components/ui/input";
 import { Tabs } from "@/components/ui/tabs";
 import { ThinkingSteps } from "@/components/ui/thinking";
+import { AccentChip, AccentDot } from "@/components/ui/accents";
 import { useDemo } from "@/components/demo/demo-provider";
 import { NilNotice } from "@/components/nil-notice";
 import { demoAiDelayMs } from "@/lib/demo/is-demo";
@@ -112,9 +113,13 @@ export function DealsView() {
         <div className="grid gap-4 md:grid-cols-2">
           {state.brandMatches.map((m) => (
             <article key={m.brand} className="slab-3d slab-float space-y-2 p-5">
-              <p className="font-label text-[11px] text-ink-faint">
-                {m.category} · {m.dealType}
-              </p>
+              <div className="flex flex-wrap items-center gap-2">
+                <AccentChip>{m.category}</AccentChip>
+                <span className="accent-tag">{m.dealType}</span>
+                <span className="rounded-full bg-primary-soft px-2 py-0.5 text-[10px] font-semibold text-primary">
+                  {m.sizeFit}
+                </span>
+              </div>
               <h3 className="text-lg font-semibold">{m.brand}</h3>
               <p className="text-sm text-ink-muted">{m.whyMatch}</p>
               <p className="text-xs text-ink-faint">Hint: {m.contactHint}</p>
@@ -217,11 +222,15 @@ export function DealsView() {
       {tab === "pipeline" ? (
         <div className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
-            <div className="flex flex-wrap gap-4">
-              <span>Pitches <strong>{totals.pitches}</strong></span>
-              <span>Reply rate <strong>{totals.replyRate}%</strong></span>
-              <span>Deals <strong>{totals.deals}</strong></span>
-              <span>$ closed <strong>${totals.closed.toLocaleString()}</strong></span>
+            <div className="flex flex-wrap gap-3">
+              <AccentChip>Pitches {totals.pitches}</AccentChip>
+              <span className="rounded-full bg-primary-soft px-2.5 py-0.5 text-[11px] font-semibold text-primary">
+                Reply {totals.replyRate}%
+              </span>
+              <AccentChip>Deals {totals.deals}</AccentChip>
+              <span className="rounded-full bg-primary-soft px-2.5 py-0.5 text-[11px] font-semibold text-primary">
+                ${totals.closed.toLocaleString()} closed
+              </span>
             </div>
             <Button size="sm" variant="outline" onClick={() => setListView((v) => !v)}>
               {listView ? "Board view" : "List view"}
@@ -234,7 +243,10 @@ export function DealsView() {
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div>
                       <p className="font-semibold">{p.brand}</p>
-                      <p className="text-xs text-ink-faint">{p.channel} · {p.status}</p>
+                      <p className="mt-1 flex flex-wrap items-center gap-2 text-xs">
+                        <span className="accent-tag">{p.channel}</span>
+                        <span className="font-medium text-primary">{p.status}</span>
+                      </p>
                     </div>
                     <select
                       className="rounded-lg border border-border bg-surface-raised px-2 py-1 text-sm"
@@ -254,8 +266,11 @@ export function DealsView() {
           ) : (
             <div className="hidden gap-3 overflow-x-auto md:flex">
               {STATUSES.map((status) => (
-                <div key={status} className="w-56 shrink-0 rounded-xl bg-canvas p-3">
-                  <p className="font-label mb-2 text-[11px] text-ink-faint">{status}</p>
+                <div key={status} className="w-56 shrink-0 rounded-xl border border-border/70 bg-canvas p-3">
+                  <p className="mb-2 flex items-center gap-2 font-label text-[11px] text-accent">
+                    <AccentDot />
+                    {status}
+                  </p>
                   <div className="space-y-2">
                     {state.pitches
                       .filter((p) => p.status === status)

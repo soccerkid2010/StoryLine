@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { AccentChip, AccentDot } from "@/components/ui/accents";
 import { PLAN_LIMITS, PRO_PRICE_USD, usageLabel } from "@/lib/plans";
 
 export const metadata = { title: "Pricing" };
@@ -33,7 +34,13 @@ export default function PricingPage() {
                   : "slab-3d slab-float float-rise screen-pop-far p-6 md:p-8"
               }
             >
-              <p className="font-label text-[11px] uppercase text-accent">{plan}</p>
+              <div className="flex flex-wrap items-center gap-2">
+                <p className="flex items-center gap-2 font-label text-[11px] uppercase text-accent">
+                  <AccentDot />
+                  {plan}
+                </p>
+                {plan === "pro" ? <AccentChip>Most chosen</AccentChip> : null}
+              </div>
               <p className="mt-2 text-3xl font-semibold">
                 {plan === "free" ? "$0" : `$${PRO_PRICE_USD}`}
                 <span className="text-base font-normal text-ink-muted">

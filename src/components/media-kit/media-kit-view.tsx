@@ -7,6 +7,7 @@ import { Input, Label } from "@/components/ui/input";
 import { useDemo } from "@/components/demo/demo-provider";
 import { NilNotice } from "@/components/nil-notice";
 import { calculateRate, formatRateRange, type Deliverable } from "@/lib/rates";
+import { AccentChip, AccentDot } from "@/components/ui/accents";
 import { demoAiDelayMs } from "@/lib/demo/is-demo";
 
 const DELIVERABLES: { id: Deliverable; label: string }[] = [
@@ -145,7 +146,13 @@ export function MediaKitView() {
               Storyline Free
             </p>
           ) : null}
-          <p className="font-label text-[11px] text-accent">Preview</p>
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+              <AccentDot />
+              Preview
+            </p>
+            <AccentChip>@{state.profile.handle}</AccentChip>
+          </div>
           <h2 className="mt-2 text-3xl font-semibold">{state.profile.fullName}</h2>
           <p className="text-ink-muted">@{state.profile.handle}</p>
           <p className="mt-4 text-xl font-medium">
@@ -160,9 +167,9 @@ export function MediaKitView() {
               ["Avg views", state.profile.avgViews],
               ["Engagement", `${state.profile.engagementRate}%`],
             ].map(([label, val]) => (
-              <div key={String(label)} className="rounded-xl bg-canvas p-3">
-                <p className="font-mono text-xs text-ink-faint">{label}</p>
-                <p className="text-lg font-semibold">
+              <div key={String(label)} className="rounded-xl border border-border/70 bg-canvas p-3">
+                <p className="font-mono text-[10px] uppercase text-accent">{label}</p>
+                <p className="text-lg font-semibold text-primary">
                   {typeof val === "number" ? val.toLocaleString() : val}
                 </p>
               </div>
@@ -170,7 +177,10 @@ export function MediaKitView() {
           </div>
           {state.mediaKit.sportsProfile ? (
             <div className="mt-6 rounded-xl border border-border p-4">
-              <p className="font-label text-[11px] text-ink-faint">Sports profile</p>
+              <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+                <AccentDot />
+                Sports profile
+              </p>
               <p className="mt-1 font-medium">
                 {state.mediaKit.sportsProfile.position} · {state.mediaKit.sportsProfile.team}
               </p>

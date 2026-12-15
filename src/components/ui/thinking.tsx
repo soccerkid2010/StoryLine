@@ -13,7 +13,8 @@ export function ThinkingSteps({ active }: { active: boolean }) {
   }, [active]);
   if (!active) return null;
   return (
-    <p className="mb-4 font-label text-[11px] text-accent" aria-live="polite">
+    <p className="mb-4 flex items-center gap-2 font-label text-[11px] text-accent" aria-live="polite">
+      <span className="accent-dot" aria-hidden />
       {STEPS[i % STEPS.length]}
     </p>
   );

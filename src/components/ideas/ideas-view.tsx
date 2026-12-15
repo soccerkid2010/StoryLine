@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input, Label } from "@/components/ui/input";
 import { Tabs } from "@/components/ui/tabs";
 import { ThinkingSteps } from "@/components/ui/thinking";
+import { AccentChip, AccentDot } from "@/components/ui/accents";
 import { useDemo } from "@/components/demo/demo-provider";
 import { demoAiDelayMs } from "@/lib/demo/is-demo";
 import type { Idea, Platform } from "@/lib/demo/types";
@@ -64,7 +65,13 @@ export function IdeasView() {
       <article className="slab-3d slab-float space-y-3 p-5">
         <div className="flex flex-wrap items-start justify-between gap-2">
           <div>
-            <p className="font-label text-[11px] text-ink-faint">{idea.format}</p>
+            <div className="mb-1 flex flex-wrap items-center gap-2">
+              <AccentChip>
+                <AccentDot className="!h-1 !w-1" />
+                {idea.format}
+              </AccentChip>
+              {idea.saved ? <span className="accent-tag">Saved</span> : null}
+            </div>
             <h3 className="text-lg font-semibold">{idea.title}</h3>
             <p className="text-sm text-ink-muted">{idea.hook}</p>
           </div>
@@ -78,7 +85,13 @@ export function IdeasView() {
           </div>
         </div>
         <p className="text-sm">{idea.caption}</p>
-        <p className="text-xs text-accent">{idea.hashtags.join(" ")}</p>
+        <div className="flex flex-wrap gap-1.5">
+          {idea.hashtags.slice(0, 6).map((tag) => (
+            <span key={tag} className="accent-tag">
+              {tag}
+            </span>
+          ))}
+        </div>
       </article>
     );
   }

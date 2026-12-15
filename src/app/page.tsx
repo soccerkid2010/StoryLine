@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { AccentChip, AccentDot } from "@/components/ui/accents";
 import { ScreenStage } from "@/components/depth/screen-stage";
 import { TiltCard } from "@/components/depth/tilt-card";
 import { PERSONAS } from "@/lib/demo/personas";
@@ -50,7 +51,10 @@ export default function LandingPage() {
       <main>
         <section className="scene-3d relative mx-auto max-w-6xl px-4 pb-20 pt-8 md:px-8 md:pb-28 md:pt-12">
           <div className="relative z-10 max-w-2xl rise-in">
-            <p className="font-label text-[11px] text-accent">Your story, turned into deals</p>
+            <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+              <AccentDot />
+              Your story, turned into deals
+            </p>
             <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-tight text-ink md:text-6xl">
               Know your story. Grow your audience.{" "}
               <span className="font-display text-ink-muted">Land the deal.</span>
@@ -74,15 +78,22 @@ export default function LandingPage() {
             <ScreenStage withStand className="rise-in-lift rise-in-delay-1 mx-auto max-w-4xl">
               <div className="relative pb-28 md:min-h-[16rem] md:pb-36">
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(228,238,248,0.7),transparent_70%)]" />
-                <p className="relative font-label text-[10px] text-ink-faint">Live preview · Storyline</p>
+                <p className="relative flex items-center gap-2 font-label text-[10px] text-accent">
+                  <AccentDot />
+                  Live preview · Storyline
+                </p>
                 <p className="relative mt-2 max-w-md text-sm text-ink-muted md:text-base">
                   Brand story, ideas, and deal drafts float forward from the screen — ready to copy, never auto-sent.
                 </p>
-                <div className="relative mt-4 hidden max-w-md grid-cols-3 gap-2 md:grid">
-                  {["Story", "Grow", "Deals"].map((label) => (
-                    <div key={label} className="rounded-lg border border-border/80 bg-canvas/80 px-3 py-2 text-xs font-medium text-ink-muted">
+                <div className="relative mt-4 hidden max-w-md flex-wrap gap-2 md:flex">
+                  {["Story", "Grow", "Deals"].map((label, i) => (
+                    <span
+                      key={label}
+                      className={i === 2 ? "select-chip select-chip-selected" : "select-chip"}
+                      data-selected={i === 2 ? "true" : "false"}
+                    >
                       {label}
-                    </div>
+                    </span>
                   ))}
                 </div>
               </div>
@@ -92,20 +103,29 @@ export default function LandingPage() {
               <div className="grid w-full max-w-4xl gap-3 px-3 md:grid-cols-3 md:gap-4 md:px-8">
                 <TiltCard pop="far" className="rise-in rise-in-delay-1 pointer-events-auto md:translate-y-2">
                   <div className="slab-3d slab-float p-4 md:p-5">
-                    <p className="font-label text-[11px] text-ink-faint">Story</p>
+                    <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+                      <AccentDot />
+                      Story
+                    </p>
                     <p className="mt-2 line-clamp-3 text-sm font-medium md:text-base">{example.story.oneLiner}</p>
                   </div>
                 </TiltCard>
                 <TiltCard pop="near" className="rise-in rise-in-delay-2 pointer-events-auto md:-translate-y-6">
                   <div className="slab-3d slab-pop p-4 md:p-5">
-                    <p className="font-label text-[11px] text-accent">Idea</p>
+                    <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+                      <AccentDot />
+                      Idea
+                    </p>
                     <p className="mt-2 text-sm font-medium md:text-base">{example.ideas[0]?.title}</p>
                     <p className="mt-1 line-clamp-2 text-sm text-ink-muted">{example.ideas[0]?.hook}</p>
                   </div>
                 </TiltCard>
                 <TiltCard pop="mid" className="rise-in rise-in-delay-3 pointer-events-auto md:translate-y-8">
                   <div className="slab-3d slab-float p-4 md:p-5">
-                    <p className="font-label text-[11px] text-ink-faint">Pitch draft</p>
+                    <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+                      <AccentDot />
+                      Pitch draft
+                    </p>
                     <p className="mt-2 line-clamp-3 text-sm text-ink-muted">{example.pitches[0]?.body}</p>
                   </div>
                 </TiltCard>
@@ -138,7 +158,14 @@ export default function LandingPage() {
             </div>
             <TiltCard pop="mid" className="mt-8">
               <div className="slab-3d slab-float p-6 md:p-8">
-                <p className="font-label text-[11px] text-accent">Example · @{example.profile.handle}</p>
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="flex items-center gap-2 font-label text-[11px] text-accent">
+                    <AccentDot />
+                    Example
+                  </p>
+                  <AccentChip>@{example.profile.handle}</AccentChip>
+                  <AccentChip>{audience === "creators" ? "Creator" : "Athlete"}</AccentChip>
+                </div>
                 <p className="mt-2 text-2xl font-semibold">{example.profile.fullName}</p>
                 <p className="mt-2 max-w-2xl text-ink-muted">{example.story.aboutMe}</p>
               </div>
@@ -159,7 +186,10 @@ export default function LandingPage() {
               <li key={s.n}>
                 <TiltCard pop={i === 1 ? "near" : "mid"}>
                   <div className="slab-3d slab-float float-rise h-full p-5">
-                    <p className="font-mono text-xs text-accent">{s.n}</p>
+                    <p className="flex items-center gap-2 font-mono text-xs text-accent">
+                      <AccentDot />
+                      {s.n}
+                    </p>
                     <h3 className="mt-2 text-xl font-semibold">{s.t}</h3>
                     <p className="mt-2 text-sm text-ink-muted">{s.d}</p>
                   </div>

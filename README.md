@@ -17,7 +17,7 @@ Demo personas: **Maya Moves** (creator) and **Jordan Reyes** (athlete). Switch f
 
 ## Palette
 
-Cream canvas and raised surfaces. **Cool blue** on primary CTAs, active nav, and focus rings. Crimson/burgundy only on section labels, alerts, and small accents. 3D bezel / floating slabs kept.
+Cream canvas and raised surfaces. **Cool blue** on CTAs, active nav, focus rings, selected chips, progress, and key icons. **Burgundy** on section labels, chips, dots, tags, and secondary emphasis — not large fills. 3D bezel / floating slabs kept.
 
 ## Scripts
 
