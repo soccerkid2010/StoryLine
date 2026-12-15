@@ -62,7 +62,9 @@ export function ProgressBar({
   className?: string;
 }) {
   const pct =
-    max === "unlimited" ? Math.min(100, value > 0 ? 28 : 0) : Math.min(100, (value / Math.max(1, max)) * 100);
+    max === "unlimited"
+      ? Math.min(24, value * 6)
+      : Math.min(100, (value / Math.max(1, max)) * 100);
   return (
     <div
       className={cn("h-1.5 w-full overflow-hidden rounded-full bg-primary-soft", className)}
