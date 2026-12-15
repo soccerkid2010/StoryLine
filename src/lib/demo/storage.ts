@@ -11,12 +11,13 @@ export type DemoState = DemoPersona & {
 };
 
 function emptyUsage() {
+  // Seed modest usage so demo progress bars show cool-blue fills.
   return {
-    idea_runs: 0,
-    pitches: 0,
-    find_me: 0,
+    idea_runs: 2,
+    pitches: 1,
+    find_me: 1,
     story_regens: 0,
-    brand_matches: 0,
+    brand_matches: 1,
   };
 }
 
