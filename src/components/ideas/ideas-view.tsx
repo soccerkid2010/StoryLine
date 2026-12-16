@@ -8,7 +8,11 @@ import { Tabs } from "@/components/ui/tabs";
 import { ThinkingSteps } from "@/components/ui/thinking";
 import { AccentChip, AccentDot } from "@/components/ui/accents";
 import { useDemo } from "@/components/demo/demo-provider";
+import { effectivePlanFromProfile } from "@/lib/demo/access";
+import { DEMO_NOW } from "@/lib/demo/clock";
+import { trackDemoEvent } from "@/lib/demo/events";
 import { demoAiDelayMs } from "@/lib/demo/is-demo";
+import { getFeatures, isWithinHistoryWindow, PRO_PRICE_USD } from "@/lib/plans";
 import type { Idea, Platform } from "@/lib/demo/types";
 
 const TABS = [
@@ -54,8 +58,13 @@ export function IdeasView() {
       whyItFits: useStory ? idea.whyItFits : "Open brief",
       format: platform,
     }));
-    setBatch(next);
-    setState((prev) => ({ ...prev, ideas: [...next, ...prev.ideas] }));
+    const stamped = next.map((idea) => ({
+      ...idea,
+      createdAt: new Date().toISOString(),
+    }));
+    setBatch(stamped);
+    setState((prev) => ({ ...prev, ideas: [...stamped, ...prev.ideas] }));
+    trackDemoEvent("idea_generated", { userId: state.profile.id });
     setThinking(false);
     setTab("history");
   }
@@ -96,7 +105,15 @@ export function IdeasView() {
     );
   }
 
-  const history = batch.length ? batch : state.ideas.slice(0, 8);
+  const plan = effectivePlanFromProfile(state.profile);
+  const historySource = batch.length ? batch : state.ideas;
+  const history = historySource.filter((idea) =>
+    isWithinHistoryWindow(idea.createdAt, plan, DEMO_NOW),
+  );
+  const hiddenOlder =
+    getFeatures(plan).historyDays != null
+      ? historySource.length - history.length
+      : 0;
 
   return (
     <>
@@ -140,9 +157,18 @@ export function IdeasView() {
       ) : null}
       {tab === "history" ? (
         <div className="space-y-4">
-          {history.map((i) => (
-            <Card key={i.id} idea={i} />
-          ))}
+          {hiddenOlder > 0 ? (
+            <p className="rounded-xl bg-primary-soft px-3 py-2 text-sm text-primary">
+              Free shows the last 30 days. {hiddenOlder} older idea
+              {hiddenOlder === 1 ? "" : "s"} stay stored — upgrade to Pro (${PRO_PRICE_USD}/mo) to
+              see full history.
+            </p>
+          ) : null}
+          {history.length ? (
+            history.map((i) => <Card key={i.id} idea={i} />)
+          ) : (
+            <p className="text-ink-muted">No ideas in this window yet.</p>
+          )}
         </div>
       ) : null}
     </>

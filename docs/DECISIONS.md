@@ -4,11 +4,18 @@
 
 - **App path**: `/home/ubuntu/storyline` (symlinked at `/agent/storyline`). No GitHub remote.
 - **Next.js 16** App Router via create-next-app (satisfies 14+).
-- **Palette — Cream, cool blue, burgundy accents** (current): cream canvas `#F4EFE4`, cream surface `#FAF6EE`, raised cream `#FFFAF2`, ink `#1A2332`. Cool blue `#1B5F9E` (hover `#164E86`, soft `#DCEAF7`) on CTAs, active nav, focus rings, selected chips, progress fills, key icons, and interactive links. Burgundy `#7A2438` (soft `#F0DCE1`) is used more visibly on section labels, chips, dots, small tags, and secondary emphasis — not large surface fills. Alerts remain `#8E1E32` / `#F6E6EA`. Accent helpers live in `src/components/ui/accents.tsx` and CSS utilities (`.accent-chip`, `.accent-tag`, `.accent-dot`, `.select-chip`, `.progress-*`).
-- Previous rebuild palette was ink + signal teal (`#EEF1F4` / `#0F766E` / rose `#BE123C`).
-- **3D**: monitor bezel landing, `AppScreenTray`, thick slabs, `TiltCard` tilt (fine pointer only); `rise-in` opacity-only so tilt works; reduced-motion + touch static.
-- **Fonts**: Inter Tight, Instrument Serif (accent words), JetBrains Mono labels — retained; chromatic restraint is in color, not type removal.
+- **Palette — Cream, cool blue, burgundy accents** (current, kept through v2): cream canvas `#F4EFE4`, cream surface `#FAF6EE`, raised cream `#FFFAF2`, ink `#1A2332`. Cool blue `#1B5F9E` (hover `#164E86`, soft `#DCEAF7`) on CTAs, active nav, focus rings, selected chips, progress fills, key icons, and interactive links. Burgundy `#7A2438` (soft `#F0DCE1`) on section labels, chips, dots, small tags, and secondary emphasis — not large surface fills. Alerts `#8E1E32` / `#F6E6EA`.
+- **Did not adopt** v2 prompt §9 soft blue `#3D5FA8` + lavender secondary — user chose to keep the current cream / cool (sky) blue / burgundy system.
+- **3D**: monitor bezel landing, `AppScreenTray`, thick slabs, `TiltCard` tilt (fine pointer only); reduced-motion + touch static.
+- **Fonts**: Inter Tight, Instrument Serif (accent words), JetBrains Mono labels.
 - Demo default when Supabase env missing or `NEXT_PUBLIC_DEMO_MODE=true`.
-- `allowedDevOrigins` includes `127.0.0.1` so local captures hydrate (Next 16 HMR).
-- Demo banner uses surface + burgundy label text (small accent), with blue reserved for CTAs / active nav / focus.
-- Media kit “Show rates” toggle; pricing lists Media kit (watermarked vs clean).
+
+## Product v2 (prompt v2)
+
+- **Pro price**: `$19/mo` (`PRO_PRICE_USD` in `lib/plans.ts`; Stripe price must match).
+- **Feature map** in `lib/plans.ts`: Free = basic rate calculator + 30-day idea history; Pro = full rates, brand suggestions, pitch tracker, media kit, priority support. Free brand_matches limit is `0`.
+- **Gating UI**: consistent `UpgradeCard` naming Pro $19/mo on Deals tabs 01/03 and Media kit editor; public `/kit/[handle]` only for Pro owners with confirmed + public kit.
+- **Referrals**: `/signup?ref=`; Account shows copyable link; `lib/referrals.ts` signup + idempotent conversion reward (free Pro month via `plan_source=referral` + `pro_until`).
+- **Waitlist**: landing + `/waitlist` forms; demo stores in localStorage; SQL `waitlist` insert-only from server.
+- **Metrics**: `lib/metrics.ts` formulas + `/admin/metrics` (demo: Maya `isAdmin`); events in demo localStorage.
+- **Support**: Pro priority support records locally / `support_requests` table; contact noted in README (`support@storyline.example`).

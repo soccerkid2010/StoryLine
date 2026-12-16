@@ -43,6 +43,7 @@ export type Idea = {
   whyItFits: string;
   saved: boolean;
   postedAt?: string;
+  createdAt?: string;
   generationId: string;
 };
 
@@ -123,6 +124,11 @@ export type DemoProfile = {
   engagementRate: number;
   plan: Plan;
   onboardedAt?: string;
+  referralCode?: string;
+  referredBy?: string | null;
+  isAdmin?: boolean;
+  planSource?: "stripe" | "comp" | "referral" | null;
+  proUntil?: string | null;
 };
 
 export type DemoPersona = {

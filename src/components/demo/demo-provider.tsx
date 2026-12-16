@@ -18,6 +18,7 @@ import {
 } from "@/lib/demo/store";
 import type { PersonaKey } from "@/lib/demo/personas";
 import { canConsume, type UsageKind } from "@/lib/plans";
+import { effectivePlanFromProfile } from "@/lib/demo/access";
 import type { Pitch, StoryData } from "@/lib/demo/types";
 import type { DemoState } from "@/lib/demo/storage";
 
@@ -53,7 +54,8 @@ export function DemoProvider({ children }: { children: React.ReactNode }) {
   const consumeUsage = useCallback((kind: UsageKind) => {
     const current = getDemoSnapshot();
     const used = current.usage[kind] ?? 0;
-    if (!canConsume(current.profile.plan, kind, used)) return false;
+    const plan = effectivePlanFromProfile(current.profile);
+    if (!canConsume(plan, kind, used)) return false;
     updateDemoState((prev) => ({
       ...prev,
       usage: { ...prev.usage, [kind]: (prev.usage[kind] ?? 0) + 1 },

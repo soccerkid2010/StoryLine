@@ -4,9 +4,11 @@ import { useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { AccentChip, AccentDot } from "@/components/ui/accents";
+import { WaitlistForm } from "@/components/waitlist/waitlist-form";
 import { ScreenStage } from "@/components/depth/screen-stage";
 import { TiltCard } from "@/components/depth/tilt-card";
 import { PERSONAS } from "@/lib/demo/personas";
+import { PRO_PRICE_USD } from "@/lib/plans";
 
 const FAQ = [
   {
@@ -71,6 +73,27 @@ export default function LandingPage() {
                   See pricing
                 </Button>
               </Link>
+            </div>
+            <div className="mt-8 grid max-w-xl gap-4 sm:grid-cols-2">
+              <div className="slab-3d slab-float p-4">
+                <p className="font-label text-[11px] text-accent">Join the waitlist</p>
+                <div className="mt-3">
+                  <WaitlistForm source="landing" compact />
+                </div>
+              </div>
+              <div className="slab-3d slab-float flex flex-col justify-between p-4">
+                <div>
+                  <p className="font-label text-[11px] text-accent">Sign up free</p>
+                  <p className="mt-2 text-sm text-ink-muted">
+                    Start building your story now — no waitlist required.
+                  </p>
+                </div>
+                <Link href="/signup" className="mt-4">
+                  <Button className="w-full" variant="secondary">
+                    Sign up free
+                  </Button>
+                </Link>
+              </div>
             </div>
           </div>
 
@@ -202,7 +225,7 @@ export default function LandingPage() {
         <section className="bg-surface py-16">
           <div className="mx-auto max-w-6xl px-4 md:px-8">
             <h2 className="text-3xl font-semibold">Simple pricing</h2>
-            <p className="mt-2 text-ink-muted">Free to start. Pro is $10/mo.</p>
+            <p className="mt-2 text-ink-muted">Free to start. Pro is ${PRO_PRICE_USD}/mo.</p>
             <Link href="/pricing" className="mt-6 inline-block">
               <Button>Compare plans</Button>
             </Link>

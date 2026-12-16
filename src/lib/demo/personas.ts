@@ -17,6 +17,11 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       "avgViews": 42000,
       "engagementRate": 6.2,
       "plan": "pro",
+      "referralCode": "maya8421",
+      "referredBy": null,
+      "isAdmin": true,
+      "planSource": "stripe",
+      "proUntil": null,
       "onboardedAt": "2026-01-10T12:00:00Z"
     },
     "sources": [
@@ -148,6 +153,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i1",
         "generationId": "m-g1",
+        "createdAt": "2025-11-01T12:00:00Z",
         "title": "Night-shift reset in 12 minutes",
         "hook": "I finish work at 7am and still train.",
         "outline": [
@@ -175,6 +181,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i2",
         "generationId": "m-g1",
+        "createdAt": "2025-11-01T12:00:00Z",
         "title": "Apartment living-room circuit",
         "hook": "No gym. No excuses. One mat.",
         "outline": [
@@ -202,6 +209,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i3",
         "generationId": "m-g1",
+        "createdAt": "2026-01-05T12:00:00Z",
         "title": "Busy calendar = shorter plan",
         "hook": "If your plan needs an hour, you will skip it.",
         "outline": [
@@ -229,6 +237,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i4",
         "generationId": "m-g1",
+        "createdAt": "2026-01-05T12:00:00Z",
         "title": "Nurse tip: warm-up that fits scrubs life",
         "hook": "What I learned leaving night shifts.",
         "outline": [
@@ -256,6 +265,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i5",
         "generationId": "m-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Beginner form check: squat",
         "hook": "If your knees cave, pause here.",
         "outline": [
@@ -283,6 +293,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i6",
         "generationId": "m-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Post-shift hydration myth",
         "hook": "Coffee is not a recovery plan.",
         "outline": [
@@ -310,6 +321,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i7",
         "generationId": "m-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Three moves for desk days",
         "hook": "Sitting 8 hours? Stand for twelve minutes.",
         "outline": [
@@ -337,6 +349,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i8",
         "generationId": "m-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Consistency streak tracker",
         "hook": "Miss a day? Restart in twelve minutes.",
         "outline": [
@@ -364,6 +377,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i9",
         "generationId": "m-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Brand day: activewear that moves",
         "hook": "What I wear when I train in an apartment.",
         "outline": [
@@ -391,6 +405,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "m-i10",
         "generationId": "m-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Sunday prep: 12-min menu",
         "hook": "Plan three short sessions, not a perfect week.",
         "outline": [
@@ -621,6 +636,11 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       "avgViews": 4800,
       "engagementRate": 8.1,
       "plan": "free",
+      "referralCode": "jordan5510",
+      "referredBy": null,
+      "isAdmin": false,
+      "planSource": null,
+      "proUntil": null,
       "onboardedAt": "2026-02-01T12:00:00Z"
     },
     "sources": [
@@ -751,6 +771,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i1",
         "generationId": "j-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Film does not lie: closeout footwork",
         "hook": "Watch my left foot on this closeout.",
         "outline": [
@@ -778,6 +799,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i2",
         "generationId": "j-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Handle drill: two-ball chaos",
         "hook": "If you can keep both alive, game pace feels slow.",
         "outline": [
@@ -805,6 +827,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i3",
         "generationId": "j-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Community court: pay it forward",
         "hook": "Same court. Different kids every summer.",
         "outline": [
@@ -832,6 +855,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i4",
         "generationId": "j-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Stats vs film: 42% three",
         "hook": "The percentage is nice. The form is the work.",
         "outline": [
@@ -859,6 +883,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i5",
         "generationId": "j-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Pre-game fuel without the hype",
         "hook": "What I actually eat before tip.",
         "outline": [
@@ -886,6 +911,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i6",
         "generationId": "j-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Local shop spotlight",
         "hook": "Support that kept our summer league running.",
         "outline": [
@@ -913,6 +939,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i7",
         "generationId": "j-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Gear check: shoes that survive courts",
         "hook": "Outdoor concrete is ruthless.",
         "outline": [
@@ -940,6 +967,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         "id": "j-i8",
         "generationId": "j-g1",
+        "createdAt": "2026-02-01T12:00:00Z",
         "title": "Summer league MVP mindset",
         "hook": "MVP is a week of boring habits.",
         "outline": [

@@ -6,12 +6,14 @@ import { Button } from "@/components/ui/button";
 import { AccentChip, AccentDot, ProgressBar } from "@/components/ui/accents";
 import { useDemo } from "@/components/demo/demo-provider";
 import { NilNotice } from "@/components/nil-notice";
+import { effectivePlanFromProfile } from "@/lib/demo/access";
 import { getLimit, remaining, usageLabel, type UsageKind } from "@/lib/plans";
 import { calculateRate, formatRateRange } from "@/lib/rates";
 
 export function DashboardView() {
   const { ready, state } = useDemo();
   if (!ready) return <p className="text-ink-muted">Loading…</p>;
+  const plan = effectivePlanFromProfile(state.profile);
 
   const followUps = state.pitches.filter((p) => p.status === "sent" && p.followUpAt);
   const nba = !state.storyConfirmed
@@ -56,7 +58,7 @@ export function DashboardView() {
             <AccentDot />
             Next best action
           </p>
-          <AccentChip>{state.profile.plan}</AccentChip>
+          <AccentChip>{plan}</AccentChip>
         </div>
         <h2 className="mt-2 text-2xl font-semibold">{nba.title}</h2>
         <div className="mt-4">
@@ -91,13 +93,13 @@ export function DashboardView() {
         <section className="slab-3d slab-float p-5">
           <p className="flex items-center gap-2 font-label text-[11px] text-accent">
             <AccentDot />
-            Usage · {state.profile.plan}
+            Usage · {plan}
           </p>
           <ul className="mt-3 space-y-3 text-sm">
             {kinds.map((k) => {
               const used = state.usage[k] ?? 0;
-              const left = remaining(state.profile.plan, k, used);
-              const limit = getLimit(state.profile.plan, k);
+              const left = remaining(plan, k, used);
+              const limit = getLimit(plan, k);
               return (
                 <li key={k} className="space-y-1.5">
                   <div className="flex justify-between gap-2">

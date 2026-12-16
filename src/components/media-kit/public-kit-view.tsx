@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PERSONAS } from "@/lib/demo/personas";
+import { profileHasFeature } from "@/lib/demo/access";
 import { calculateRate, formatRateRange } from "@/lib/rates";
 
 export function PublicKitView({ handle }: { handle: string }) {
@@ -8,11 +9,20 @@ export function PublicKitView({ handle }: { handle: string }) {
       (p) => p.profile.handle.toLowerCase() === handle.toLowerCase(),
     ) ?? null;
 
-  if (!persona || !persona.mediaKitPublic || !persona.storyConfirmed) {
+  const allowed =
+    persona &&
+    persona.mediaKitPublic &&
+    persona.storyConfirmed &&
+    profileHasFeature(persona.profile, "mediaKit");
+
+  if (!allowed) {
     return (
       <div className="perspective-floor flex min-h-dvh items-center justify-center px-4 text-center">
         <div>
           <h1 className="text-2xl font-semibold">Kit not found</h1>
+          <p className="mt-2 text-sm text-ink-muted">
+            Public kits are available for Pro creators with a confirmed story.
+          </p>
           <Link href="/" className="mt-4 inline-block text-primary">
             ← Storyline
           </Link>
