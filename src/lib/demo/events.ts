@@ -12,6 +12,19 @@ export type WaitlistEntry = {
   createdAt: string;
 };
 
+let eventsCache: MetricEvent[] | null = null;
+let waitlistCache: WaitlistEntry[] | null = null;
+const listeners = new Set<() => void>();
+
+function emit() {
+  listeners.forEach((l) => l());
+}
+
+export function subscribeDemoEvents(listener: () => void) {
+  listeners.add(listener);
+  return () => listeners.delete(listener);
+}
+
 function readJson<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;
   try {
@@ -28,7 +41,10 @@ function writeJson(key: string, value: unknown) {
 }
 
 export function listDemoEvents(): MetricEvent[] {
-  return readJson<MetricEvent[]>(KEY, seedEvents());
+  if (!eventsCache) {
+    eventsCache = readJson<MetricEvent[]>(KEY, seedEvents());
+  }
+  return eventsCache;
 }
 
 export function trackDemoEvent(
@@ -43,12 +59,17 @@ export function trackDemoEvent(
     props: props?.props,
     createdAt: new Date().toISOString(),
   };
-  writeJson(KEY, [next, ...events].slice(0, 500));
+  eventsCache = [next, ...events].slice(0, 500);
+  writeJson(KEY, eventsCache);
+  emit();
   return next;
 }
 
 export function listWaitlist(): WaitlistEntry[] {
-  return readJson<WaitlistEntry[]>(WAITLIST_KEY, []);
+  if (!waitlistCache) {
+    waitlistCache = readJson<WaitlistEntry[]>(WAITLIST_KEY, []);
+  }
+  return waitlistCache;
 }
 
 export function joinWaitlist(input: {
@@ -73,8 +94,10 @@ export function joinWaitlist(input: {
     referralCode: input.referralCode,
     createdAt: new Date().toISOString(),
   };
-  writeJson(WAITLIST_KEY, [entry, ...existing]);
+  waitlistCache = [entry, ...existing];
+  writeJson(WAITLIST_KEY, waitlistCache);
   trackDemoEvent("waitlist_joined", { props: { email, userType: input.userType } });
+  emit();
   return { ok: true, entry };
 }
 

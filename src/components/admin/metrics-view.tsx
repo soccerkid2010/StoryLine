@@ -6,17 +6,25 @@ import { AccentDot } from "@/components/ui/accents";
 import { useDemo } from "@/components/demo/demo-provider";
 import { DEMO_NOW } from "@/lib/demo/clock";
 import { buildMetricsSnapshot } from "@/lib/metrics";
-import { listDemoEvents, listWaitlist } from "@/lib/demo/events";
+import {
+  listDemoEvents,
+  listWaitlist,
+  subscribeDemoEvents,
+} from "@/lib/demo/events";
 import { Providers } from "@/components/providers";
-
-function subscribe() {
-  return () => undefined;
-}
 
 function MetricsInner() {
   const { ready, state } = useDemo();
-  const events = useSyncExternalStore(subscribe, listDemoEvents, listDemoEvents);
-  const waitlist = useSyncExternalStore(subscribe, listWaitlist, listWaitlist);
+  const events = useSyncExternalStore(
+    subscribeDemoEvents,
+    listDemoEvents,
+    listDemoEvents,
+  );
+  const waitlist = useSyncExternalStore(
+    subscribeDemoEvents,
+    listWaitlist,
+    listWaitlist,
+  );
 
   const snap = useMemo(
     () =>

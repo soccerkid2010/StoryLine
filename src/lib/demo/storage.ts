@@ -12,12 +12,13 @@ export type DemoState = DemoPersona & {
 
 function emptyUsage() {
   // Seed modest usage so demo progress bars show cool-blue fills.
+  // brand_matches stays 0 — Free limit is 0 (Pro-gated).
   return {
     idea_runs: 2,
     pitches: 1,
     find_me: 1,
     story_regens: 0,
-    brand_matches: 1,
+    brand_matches: 0,
   };
 }
 
