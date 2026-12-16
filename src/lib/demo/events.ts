@@ -102,29 +102,30 @@ export function joinWaitlist(input: {
 }
 
 function seedEvents(): MetricEvent[] {
+  // Dated relative to DEMO_NOW (2026-03-15) so weekly table + retention demos look sensible.
   return [
-    { id: "s1", userId: "demo-maya", name: "signup", createdAt: "2026-01-10T12:00:00Z" },
-    { id: "s2", userId: "demo-jordan", name: "signup", createdAt: "2026-01-12T12:00:00Z" },
+    { id: "s1", userId: "demo-maya", name: "signup", createdAt: "2026-02-20T12:00:00Z" },
+    { id: "s2", userId: "demo-jordan", name: "signup", createdAt: "2026-02-22T12:00:00Z" },
     {
       id: "s3",
       userId: "demo-maya",
       name: "idea_generated",
-      createdAt: "2026-01-11T12:00:00Z",
+      createdAt: "2026-02-21T12:00:00Z",
     },
-    { id: "s4", userId: "demo-maya", name: "session", createdAt: "2026-01-18T12:00:00Z" },
+    { id: "s4", userId: "demo-maya", name: "session", createdAt: "2026-03-01T12:00:00Z" },
     {
       id: "s5",
       userId: "demo-maya",
       name: "pitch_generated",
-      createdAt: "2026-01-12T15:00:00Z",
+      createdAt: "2026-02-22T15:00:00Z",
     },
-    { id: "s6", userId: "demo-maya", name: "pro_started", createdAt: "2026-01-20T12:00:00Z" },
+    { id: "s6", userId: "demo-maya", name: "pro_started", createdAt: "2026-02-25T12:00:00Z" },
     {
       id: "s7",
       userId: "demo-maya",
       name: "referral_converted",
-      createdAt: "2026-02-01T12:00:00Z",
+      createdAt: "2026-03-05T12:00:00Z",
     },
-    { id: "s8", name: "waitlist_joined", createdAt: "2026-01-05T12:00:00Z" },
+    { id: "s8", name: "waitlist_joined", createdAt: "2026-03-01T12:00:00Z" },
   ];
 }
