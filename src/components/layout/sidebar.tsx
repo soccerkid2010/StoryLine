@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 export function Sidebar() {
   const pathname = usePathname();
   return (
-    <aside className="relative z-20 hidden md:flex md:w-60 md:shrink-0 md:flex-col md:border-r md:border-border md:bg-surface md:shadow-[8px_0_24px_-18px_rgba(15,23,42,0.2)]">
+    <aside className="relative z-20 hidden md:flex md:w-60 md:shrink-0 md:flex-col md:border-r md:border-border md:bg-surface md:shadow-[8px_0_24px_-18px_rgba(20,20,22,0.2)]">
       <div className="flex h-16 items-center gap-2 border-b border-border px-5">
         <span className="accent-dot" aria-hidden />
         <Link href="/dashboard" className="text-xl font-semibold tracking-tight text-ink">

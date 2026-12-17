@@ -4,8 +4,8 @@
 
 - **App path**: `/home/ubuntu/storyline` (symlinked at `/agent/storyline`). No GitHub remote.
 - **Next.js 16** App Router via create-next-app (satisfies 14+).
-- **Palette — Cream, cool blue, burgundy accents** (current, kept through v2): cream canvas `#F4EFE4`, cream surface `#FAF6EE`, raised cream `#FFFAF2`, ink `#1A2332`. Cool blue `#1B5F9E` (hover `#164E86`, soft `#DCEAF7`) on CTAs, active nav, focus rings, selected chips, progress fills, key icons, and interactive links. Burgundy `#7A2438` (soft `#F0DCE1`) on section labels, chips, dots, small tags, and secondary emphasis — not large surface fills. Alerts `#8E1E32` / `#F6E6EA`.
-- **Did not adopt** v2 prompt §9 soft blue `#3D5FA8` + lavender secondary — user chose to keep the current cream / cool (sky) blue / burgundy system.
+- **Palette — Cream, platinum black, red accent hints** (current): cream canvas `#F4EFE4`, cream surface `#FAF6EE`, raised cream `#FFFAF2`, ink `#161618`. Platinum black `#141416` (hover `#000000`, soft `#E8E4DB`) on CTAs, active nav, focus rings, selected chips, progress fills, key icons, and interactive links. Red accent `#9B1C2E` (soft `#F6E4E7`) on section labels, chips, dots, small tags, and alerts — not large surface fills. Alerts `#8E1E32` / `#F6E6EA`.
+- **Superseded** cream / cool sky blue `#1B5F9E` / burgundy chrome; blue primary replaced by platinum black per user palette change.
 - **3D**: monitor bezel landing, `AppScreenTray`, thick slabs, `TiltCard` tilt (fine pointer only); reduced-motion + touch static.
 - **Fonts**: Inter Tight, Instrument Serif (accent words), JetBrains Mono labels.
 - Demo default when Supabase env missing or `NEXT_PUBLIC_DEMO_MODE=true`.

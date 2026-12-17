@@ -100,7 +100,7 @@ export default function LandingPage() {
           <div className="relative z-0 mt-10 md:mt-12">
             <ScreenStage withStand className="rise-in-lift rise-in-delay-1 mx-auto max-w-4xl">
               <div className="relative pb-28 md:min-h-[16rem] md:pb-36">
-                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(228,238,248,0.7),transparent_70%)]" />
+                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(232,228,219,0.7),transparent_70%)]" />
                 <p className="relative flex items-center gap-2 font-label text-[10px] text-accent">
                   <AccentDot />
                   Live preview · Storyline
