@@ -9,7 +9,7 @@ import {
 } from "./story";
 
 describe("story schemas", () => {
-  it("validates demo creator story/voice", () => {
+  it("validates Brightline story/voice", () => {
     expect(storySchema.safeParse(PERSONAS.creator.story).success).toBe(true);
     expect(voiceSchema.safeParse(PERSONAS.creator.voice).success).toBe(true);
   });

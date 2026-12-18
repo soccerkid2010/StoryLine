@@ -13,7 +13,7 @@ pnpm dev
 
 Open http://localhost:3000 → **Try the demo, no sign-up**.
 
-Demo personas: **Demo Creator** (Pro, admin) and **Demo Athlete** (Free). Switch from the demo banner to see Pro gating and athlete NIL notices.
+Try-it personas: **Brightline** (@brightline, Pro) — a personal brand landing deals — and **Home Court** (@homecourt, Free) — an athlete building NIL-ready story. Switch from the banner to see Pro gating and athlete notices.
 
 ## Plans
 

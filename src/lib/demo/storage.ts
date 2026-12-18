@@ -1,8 +1,8 @@
 import { clonePersona, DEFAULT_PERSONA, type PersonaKey } from "./personas";
 import type { DemoPersona } from "./types";
 
-const PERSONA_KEY = "storyline.demo.persona.v2";
-const STATE_KEY = "storyline.demo.state.v2";
+const PERSONA_KEY = "storyline.demo.persona.v3";
+const STATE_KEY = "storyline.demo.state.v3";
 const SEED_CREATED_AT = "2026-01-10T12:00:00.000Z";
 
 export type DemoState = DemoPersona & {

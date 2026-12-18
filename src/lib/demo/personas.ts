@@ -6,9 +6,9 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
   creator: {
     key: "creator",
     profile: {
-      id: "demo-creator",
-      fullName: "Demo Creator",
-      handle: "democreator",
+      id: "persona-brightline",
+      fullName: "Brightline",
+      handle: "brightline",
       userType: "creator",
       platform: "tiktok",
       niche: "personal brand",
@@ -17,7 +17,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       avgViews: 42000,
       engagementRate: 6.2,
       plan: "pro",
-      referralCode: "creator1001",
+      referralCode: "brightline91",
       referredBy: null,
       isAdmin: true,
       planSource: "stripe",
@@ -28,7 +28,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         id: "c1",
         kind: "url",
-        url: "https://www.tiktok.com/@democreator",
+        url: "https://www.tiktok.com/@brightline",
         title: "TikTok",
         rawText: "Personal brand tips and behind-the-scenes deal stories.",
         confirmed: true,
@@ -86,11 +86,11 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       },
     ],
     story: {
-      oneLiner: "Creator building a clear personal brand that brands can trust",
+      oneLiner: "A clear personal brand — so the right deals come to you",
       shortBio:
-        "I help audiences know what I stand for — and help brands see the fit before the pitch.",
+        "I make my story obvious — so brands see the fit before I ever hit send.",
       aboutMe:
-        "I started sharing what I was learning about growing online, then turned that into a simple personal brand: clear story, consistent content, and honest deal drafts. My audience follows for practical ideas and a voice that sounds like a real person, not a press release. I only send pitches myself — Storyline drafts, I decide.",
+        "I grew an audience by showing the work — then needed a sharper story and pitches that still sounded like me. Now every draft starts from a confirmed one-liner, proof points, and a voice I actually use. Storyline writes the first pass; I send it myself.",
       origin:
         "Grew an audience by posting weekly, then needed a cleaner story and rate story for brand outreach.",
       values: ["Clarity", "Consistency", "Honesty", "Craft"],
@@ -111,12 +111,12 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       ],
       proofPoints: [
         {
-          text: "Sample media kit used in outreach",
+          text: "Shareable media kit used in outreach",
           sourceUrl: "https://creatorblog.example/sample-feature",
         },
         {
           text: "Consistent weekly posting streak",
-          sourceUrl: "https://www.tiktok.com/@democreator",
+          sourceUrl: "https://www.tiktok.com/@brightline",
         },
       ],
       brandFit: {
@@ -274,7 +274,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
         channel: "email",
         status: "sent",
         subject: "Personal brand × toolkit partnership",
-        body: "Hi — I'm Demo Creator (@democreator). Draft only, never auto-sent.",
+        body: "Hi — I'm Brightline (@brightline). Draft only, never auto-sent.",
         followUp: "Circling back on collaborating.",
         personalizationNotes: "Lead with one-liner and audience fit",
         sentAt: "2026-02-01T15:00:00Z",
@@ -356,8 +356,8 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       },
     ],
     mediaKit: {
-      contactEmail: "hello@democreator.example",
-      contactHandle: "@democreator",
+      contactEmail: "hello@brightline.example",
+      contactHandle: "@brightline",
       showRates: true,
       showProof: true,
     },
@@ -366,25 +366,25 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
   athlete: {
     key: "athlete",
     profile: {
-      id: "demo-athlete",
-      fullName: "Demo Athlete",
-      handle: "demoathlete",
+      id: "persona-homecourt",
+      fullName: "Home Court",
+      handle: "homecourt",
       userType: "athlete",
       platform: "instagram",
       niche: "sports",
       city: "Anytown",
       sport: "Basketball",
       position: "Point guard",
-      team: "Sample High",
+      team: "Riverside Prep",
       classYear: 2027,
       level: "HS",
       isMinor: true,
-      guardianEmail: "guardian@example.com",
+      guardianEmail: "parent@homecourt.example",
       followers: 2100,
       avgViews: 4800,
       engagementRate: 8.1,
       plan: "free",
-      referralCode: "athlete2002",
+      referralCode: "homecourt27",
       referredBy: null,
       isAdmin: false,
       planSource: null,
@@ -395,9 +395,9 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       {
         id: "a1",
         kind: "url",
-        url: "https://www.instagram.com/demoathlete",
+        url: "https://www.instagram.com/homecourt",
         title: "IG",
-        rawText: "Sample High · point guard · class of 2027",
+        rawText: "Riverside Prep · point guard · class of 2027",
         confirmed: true,
       },
       {
@@ -411,7 +411,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
     searchResults: [
       {
         url: "https://localsports.example/sample-high-preview",
-        title: "Sample High season preview",
+        title: "Riverside Prep season preview",
         snippet: "Mention of the starting point guard.",
         type: "article",
         likely_about_user: 0.8,
@@ -419,7 +419,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
         confirmed: true,
       },
       {
-        url: "https://hudl.example/demoathlete",
+        url: "https://hudl.example/homecourt",
         title: "Highlight reel",
         snippet: "Public highlight link.",
         type: "feature",
@@ -446,11 +446,11 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
     ],
     story: {
       oneLiner:
-        "High school point guard building a personal brand around team-first play",
+        "Point guard building a personal brand teams and local partners trust",
       shortBio:
-        "Sample High PG (2027). Open to local partnerships that fit school rules.",
+        "Riverside Prep PG · 2027. Local partnerships welcome — school rules first.",
       aboutMe:
-        "I grew up learning to win with vision and work rate. As Sample High's point guard I care about making teammates better — and building a personal brand that matches that story. Any deal has to fit school and association rules; a parent or guardian reviews what I sign.",
+        "I grew up learning to win with vision and work rate. As Riverside Prep's point guard I care about making teammates better — and building a personal brand that matches that story. Any deal has to fit school and association rules; a parent or guardian reviews what I sign.",
       origin: "Started as the smallest kid in the gym and learned to lead with assists.",
       values: ["Team first", "Work ethic", "Community", "Humility"],
       audience: {
@@ -466,12 +466,12 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       ],
       proofPoints: [
         {
-          text: "Starting point guard — Sample High",
+          text: "Starting point guard — Riverside Prep",
           sourceUrl: "https://localsports.example/sample-high-preview",
         },
         {
           text: "Public highlight reel",
-          sourceUrl: "https://hudl.example/demoathlete",
+          sourceUrl: "https://hudl.example/homecourt",
         },
       ],
       brandFit: {
@@ -517,7 +517,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
         "#NIL",
         "#Training",
         "#Community",
-        "#SampleHigh",
+        "#RiversidePrep",
       ],
       format: "reel",
       whyItFits: "Sports-journey pillar",
@@ -596,7 +596,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
         channel: "email",
         status: "draft",
         subject: "Local partnership idea",
-        body: "Hi — Demo Athlete (@demoathlete). Draft only; guardian reviews before send.",
+        body: "Hi — Home Court (@homecourt). Draft only; guardian reviews before send.",
         followUp: "Follow up after school approval.",
         personalizationNotes: "NIL checklist first",
       },
@@ -633,16 +633,16 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
       },
     ],
     mediaKit: {
-      contactEmail: "bookings@demoathlete.example",
-      contactHandle: "@demoathlete",
+      contactEmail: "bookings@homecourt.example",
+      contactHandle: "@homecourt",
       showRates: true,
       showProof: true,
       sportsProfile: {
         sport: "Basketball",
         position: "Point guard",
-        team: "Sample High",
+        team: "Riverside Prep",
         stats: ["Assists-first", "Starting PG", "Class of 2027"],
-        highlights: ["https://hudl.example/demoathlete"],
+        highlights: ["https://hudl.example/homecourt"],
       },
     },
     mediaKitPublic: false,

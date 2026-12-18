@@ -159,7 +159,7 @@ export function DashboardView() {
           </div>
           <p className="mt-2 text-lg font-medium">/kit/{state.profile.handle}</p>
           <p className="mt-1 text-sm text-ink-muted">
-            Sample rate ({rate.tier}): {formatRateRange(rate)}
+            Suggested rate ({rate.tier}): {formatRateRange(rate)}
           </p>
           <Link href="/media-kit" className="mt-3 inline-block">
             <Button variant="outline" size="sm">

@@ -8,14 +8,14 @@ export function DemoBanner() {
   const { state, reset, switchTo } = useDemo();
   const other = state.key === "creator" ? "athlete" : "creator";
   const otherLabel =
-    state.key === "creator" ? "Demo Athlete (Free)" : "Demo Creator (Pro)";
+    state.key === "creator" ? "Home Court (athlete · Free)" : "Brightline (Pro)";
   return (
     <div className="border-b border-border bg-surface px-3 py-2 text-sm text-ink">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-2">
           <AccentChip>
             <AccentDot className="!h-1 !w-1" />
-            Demo mode · sample data
+            Try Storyline · live sample
           </AccentChip>
           <span className="font-normal text-ink-muted">
             Viewing {state.profile.fullName} (@{state.profile.handle})
