@@ -15,7 +15,7 @@ function Inner() {
   const [step, setStep] = useState(1);
   const [userType, setUserType] = useState<UserType>("creator");
   const [platform, setPlatform] = useState<Platform>("tiktok");
-  const [niche, setNiche] = useState("fitness");
+  const [niche, setNiche] = useState("personal brand");
   const [followers, setFollowers] = useState(1000);
 
   function finish(toSources: boolean) {

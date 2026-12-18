@@ -6,8 +6,8 @@ describe("assertSelfOnlySearch", () => {
     expect(
       assertSelfOnlySearch({
         signedInUserId: "u1",
-        queryName: "Maya Chen",
-        profileFullName: "Maya Chen",
+        queryName: "Demo Creator",
+        profileFullName: "Demo Creator",
         confirmedIsMe: false,
       }).ok,
     ).toBe(true);
@@ -18,7 +18,7 @@ describe("assertSelfOnlySearch", () => {
       assertSelfOnlySearch({
         signedInUserId: "u1",
         queryName: "Someone Else",
-        profileFullName: "Maya Chen",
+        profileFullName: "Demo Creator",
         confirmedIsMe: false,
       }).ok,
     ).toBe(false);
@@ -28,8 +28,8 @@ describe("assertSelfOnlySearch", () => {
     expect(
       assertSelfOnlySearch({
         signedInUserId: "u1",
-        queryName: "Maya C.",
-        profileFullName: "Maya Chen",
+        queryName: "Demo C.",
+        profileFullName: "Demo Creator",
         confirmedIsMe: true,
       }).ok,
     ).toBe(true);

@@ -132,7 +132,7 @@ export type DemoProfile = {
 };
 
 export type DemoPersona = {
-  key: "maya" | "jordan";
+  key: "creator" | "athlete";
   profile: DemoProfile;
   sources: Source[];
   searchResults: SearchResult[];

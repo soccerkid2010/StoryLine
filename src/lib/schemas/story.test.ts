@@ -2,20 +2,20 @@ import { describe, expect, it } from "vitest";
 import { PERSONAS } from "@/lib/demo/personas";
 import {
   brandMatchesResponseSchema,
-  ideasResponseSchema,
+  ideaSchema,
   pitchSchema,
   storySchema,
   voiceSchema,
 } from "./story";
 
-describe("zod schemas", () => {
-  it("validates maya story/voice", () => {
-    expect(storySchema.safeParse(PERSONAS.maya.story).success).toBe(true);
-    expect(voiceSchema.safeParse(PERSONAS.maya.voice).success).toBe(true);
+describe("story schemas", () => {
+  it("validates demo creator story/voice", () => {
+    expect(storySchema.safeParse(PERSONAS.creator.story).success).toBe(true);
+    expect(voiceSchema.safeParse(PERSONAS.creator.voice).success).toBe(true);
   });
 
-  it("validates ideas and matches", () => {
-    const ideas = PERSONAS.maya.ideas.map((i) => ({
+  it("validates demo ideas and brand matches", () => {
+    const ideas = PERSONAS.creator.ideas.map((i) => ({
       title: i.title,
       hook: i.hook,
       outline: i.outline,
@@ -24,15 +24,15 @@ describe("zod schemas", () => {
       format: i.format,
       whyItFits: i.whyItFits,
     }));
-    expect(ideasResponseSchema.safeParse({ ideas }).success).toBe(true);
+    expect(ideas.every((idea) => ideaSchema.safeParse(idea).success)).toBe(true);
     expect(
-      brandMatchesResponseSchema.safeParse({ matches: PERSONAS.maya.brandMatches })
+      brandMatchesResponseSchema.safeParse({ matches: PERSONAS.creator.brandMatches })
         .success,
     ).toBe(true);
   });
 
-  it("validates pitch", () => {
-    const p = PERSONAS.maya.pitches[0];
+  it("validates a pitch draft shape", () => {
+    const p = PERSONAS.creator.pitches[0];
     expect(
       pitchSchema.safeParse({
         subject: p.subject,

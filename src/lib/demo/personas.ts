@@ -1,1134 +1,655 @@
 import type { DemoPersona } from "./types";
 
-export type PersonaKey = "maya" | "jordan";
+export type PersonaKey = "creator" | "athlete";
 
 export const PERSONAS: Record<PersonaKey, DemoPersona> = {
-  "maya": {
-    "key": "maya",
-    "profile": {
-      "id": "demo-maya",
-      "fullName": "Maya Chen",
-      "handle": "mayamoves",
-      "userType": "creator",
-      "platform": "tiktok",
-      "niche": "fitness",
-      "city": "Austin, TX",
-      "followers": 18400,
-      "avgViews": 42000,
-      "engagementRate": 6.2,
-      "plan": "pro",
-      "referralCode": "maya8421",
-      "referredBy": null,
-      "isAdmin": true,
-      "planSource": "stripe",
-      "proUntil": null,
-      "onboardedAt": "2026-01-10T12:00:00Z"
+  creator: {
+    key: "creator",
+    profile: {
+      id: "demo-creator",
+      fullName: "Demo Creator",
+      handle: "democreator",
+      userType: "creator",
+      platform: "tiktok",
+      niche: "personal brand",
+      city: "Anytown",
+      followers: 18400,
+      avgViews: 42000,
+      engagementRate: 6.2,
+      plan: "pro",
+      referralCode: "creator1001",
+      referredBy: null,
+      isAdmin: true,
+      planSource: "stripe",
+      proUntil: null,
+      onboardedAt: "2026-01-10T12:00:00Z",
     },
-    "sources": [
+    sources: [
       {
-        "id": "m1",
-        "kind": "url",
-        "url": "https://www.tiktok.com/@mayamoves",
-        "title": "TikTok",
-        "rawText": "12-minute workouts for busy beginners",
-        "confirmed": true
+        id: "c1",
+        kind: "url",
+        url: "https://www.tiktok.com/@democreator",
+        title: "TikTok",
+        rawText: "Personal brand tips and behind-the-scenes deal stories.",
+        confirmed: true,
       },
       {
-        "id": "m2",
-        "kind": "paste",
-        "title": "Bio",
-        "rawText": "Ex-nurse teaching 12-minute workouts. No gym required.",
-        "confirmed": true
-      }
+        id: "c2",
+        kind: "paste",
+        title: "Bio",
+        rawText: "Helping creators turn their story into brand deals.",
+        confirmed: true,
+      },
+      {
+        id: "c3",
+        kind: "paste",
+        title: "Captions",
+        rawText:
+          "Your story is the pitch. Draft first, send yourself. Consistency beats virality.",
+        confirmed: true,
+      },
     ],
-    "searchResults": [
+    searchResults: [
       {
-        "url": "https://austinwellness.example/maya",
-        "title": "Nurse to creator: Maya Chen",
-        "snippet": "Austin creator @mayamoves on short workouts.",
-        "type": "feature",
-        "likely_about_user": 0.94,
-        "reason": "Name+handle",
-        "confirmed": true
+        url: "https://creatorblog.example/sample-feature",
+        title: "How a mid-size creator landed first paid deals",
+        snippet: "Generic feature about pitching with a clear one-liner.",
+        type: "feature",
+        likely_about_user: 0.82,
+        reason: "Handle and niche match sample bio.",
+        confirmed: true,
       },
       {
-        "url": "https://podcast.example/ep42",
-        "title": "Move Better Ep 42",
-        "snippet": "Maya on night-shift habits.",
-        "type": "podcast",
-        "likely_about_user": 0.88,
-        "reason": "Name+niche",
-        "confirmed": true
+        url: "https://podcast.example/creator-ep",
+        title: "Podcast: personal brand basics",
+        snippet: "Interview-style clip about story pillars.",
+        type: "podcast",
+        likely_about_user: 0.7,
+        reason: "Same niche language; confirm before using.",
+        confirmed: true,
       },
       {
-        "url": "https://news.example/ballet",
-        "title": "Maya Chen joins ballet",
-        "snippet": "Different Maya.",
-        "type": "article",
-        "likely_about_user": 0.2,
-        "reason": "Name only",
-        "confirmed": false
+        url: "https://news.example/other-creator",
+        title: "Different creator, similar name",
+        snippet: "Unrelated profile — leave unchecked.",
+        type: "other",
+        likely_about_user: 0.2,
+        reason: "Low confidence; different city.",
       },
       {
-        "url": "https://local.example/yoga",
-        "title": "Maya Moves yoga Denver",
-        "snippet": "Unclear link.",
-        "type": "other",
-        "likely_about_user": 0.35,
-        "reason": "Similar brand",
-        "confirmed": false
-      }
+        url: "https://directory.example/listing",
+        title: "Creator directory listing",
+        snippet: "Thin bio match only.",
+        type: "social",
+        likely_about_user: 0.45,
+        reason: "Partial overlap — start unchecked.",
+      },
     ],
-    "story": {
-      "oneLiner": "Former night-shift nurse who built a 12-minute workout habit for busy beginners",
-      "shortBio": "Ex-nurse teaching 12-minute workouts for busy beginners. No gym. No guilt.",
-      "aboutMe": "I spent years finishing night shifts at 7 a.m. and still trying to squeeze in a workout. Most plans asked for an hour I didn't have, so I built a 12-minute routine that stuck. Now I help busy beginners train anywhere.",
-      "origin": "After years of night shifts, twelve minutes was the plan that fit.",
-      "values": [
-        "Consistency over intensity",
-        "No gym required",
-        "Beginner-first",
-        "Habit over hype"
-      ],
-      "audience": {
-        "who": "Busy beginners and working professionals",
-        "painPoints": [
-          "No time",
-          "Gym intimidation",
-          "Burnout"
+    story: {
+      oneLiner: "Creator building a clear personal brand that brands can trust",
+      shortBio:
+        "I help audiences know what I stand for — and help brands see the fit before the pitch.",
+      aboutMe:
+        "I started sharing what I was learning about growing online, then turned that into a simple personal brand: clear story, consistent content, and honest deal drafts. My audience follows for practical ideas and a voice that sounds like a real person, not a press release. I only send pitches myself — Storyline drafts, I decide.",
+      origin:
+        "Grew an audience by posting weekly, then needed a cleaner story and rate story for brand outreach.",
+      values: ["Clarity", "Consistency", "Honesty", "Craft"],
+      audience: {
+        who: "Creators and builders figuring out their personal brand",
+        painPoints: [
+          "Unclear positioning",
+          "Awkward pitches",
+          "Inconsistent posting",
         ],
-        "whyTheyFollow": "Practical short workouts"
+        whyTheyFollow: "Practical story and deal guidance that feels human",
       },
-      "signatureContent": [
-        "12-minute circuits",
-        "Night-shift tips",
-        "Apartment moves"
+      signatureContent: [
+        "Story one-liner breakdowns",
+        "Pitch draft walkthroughs",
+        "Weekly idea lists",
+        "Behind-the-scenes deal notes",
       ],
-      "proofPoints": [
+      proofPoints: [
         {
-          "text": "Featured in Austin Wellness",
-          "sourceUrl": "https://austinwellness.example/maya"
+          text: "Sample media kit used in outreach",
+          sourceUrl: "https://creatorblog.example/sample-feature",
         },
         {
-          "text": "18.4k TikTok · 6.2% engagement"
+          text: "Consistent weekly posting streak",
+          sourceUrl: "https://www.tiktok.com/@democreator",
         },
-        {
-          "text": "Move Better podcast Ep 42",
-          "sourceUrl": "https://podcast.example/ep42"
-        }
       ],
-      "brandFit": {
-        "categories": [
-          "Activewear",
-          "Fitness apps",
-          "Nutrition"
-        ],
-        "avoid": [
-          "Crash diets"
-        ]
+      brandFit: {
+        categories: ["Creator tools", "Education", "Lifestyle", "Productivity"],
+        avoid: ["Scams", "Spammy affiliate mills"],
       },
-      "confidence": "high",
-      "missingInfo": [
-        "Prior brand partners?"
-      ]
+      confidence: "high",
+      missingInfo: ["Preferred rate floor", "Top three dream brands"],
     },
-    "storyConfirmed": true,
-    "voice": {
-      "toneWords": [
-        "direct",
-        "warm",
-        "practical"
+    storyConfirmed: true,
+    voice: {
+      toneWords: ["clear", "warm", "direct", "practical"],
+      sentenceLength: "medium",
+      emojiUse: "light",
+      phrases: ["Know your story", "You send it", "Draft first"],
+      avoid: ["Hype", "Fake urgency"],
+    },
+    ideas: Array.from({ length: 10 }, (_, i) => ({
+      id: `ci${i + 1}`,
+      generationId: "cg1",
+      createdAt:
+        i < 2
+          ? "2025-11-01T12:00:00Z"
+          : i < 4
+            ? "2026-01-05T12:00:00Z"
+            : "2026-02-01T12:00:00Z",
+      title: [
+        "One-liner challenge",
+        "Pitch anatomy",
+        "Story pillars board",
+        "Rate honesty reel",
+        "Audience pain map",
+        "Confirm-your-story checklist",
+        "DM vs email",
+        "Media kit walkthrough",
+        "Week of ideas",
+        "What not to invent",
+      ][i],
+      hook: [
+        "Can you say your brand in 15 words?",
+        "Every pitch has three beats.",
+        "Three pillars beat ten topics.",
+        "Show the range, not the flex.",
+        "Write who you help out loud.",
+        "Confirm before you publish.",
+        "Same story, different channel.",
+        "What brands actually need to see.",
+        "Seven ideas from one pillar.",
+        "Proof points need sources.",
+      ][i],
+      outline: ["Setup", "Example", "CTA"],
+      caption: "Draft caption — edit to match your voice. #PersonalBrand #Creators",
+      hashtags: [
+        "#PersonalBrand",
+        "#Creators",
+        "#BrandDeals",
+        "#Storyline",
+        "#ContentIdeas",
+        "#PitchDraft",
+        "#MediaKit",
+        "#CreatorTips",
+        "#Growth",
+        "#Audience",
       ],
-      "sentenceLength": "short",
-      "emojiUse": "light",
-      "phrases": [
-        "You have time.",
-        "Twelve minutes."
-      ],
-      "avoid": [
-        "Grindset"
-      ]
+      format: i % 2 === 0 ? "short video" : "carousel",
+      whyItFits: "Links to a core story pillar",
+      saved: i < 3,
+    })),
+    brandMatches: [
+      {
+        brand: "Creator toolkit brand",
+        category: "Creator tools",
+        whyMatch: "Audience already shops for scheduling and editing tools.",
+        dealType: "affiliate",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Notebook / stationery brand",
+        category: "Lifestyle",
+        whyMatch: "Story-planning content pairs with physical planning products.",
+        dealType: "gifted",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Online course platform",
+        category: "Education",
+        whyMatch: "Teaching-style posts match course-hosting partners.",
+        dealType: "paid",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Productivity app",
+        category: "Productivity",
+        whyMatch: "Consistency pillars map cleanly to habit apps.",
+        dealType: "ambassador",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Audio gear brand",
+        category: "Creator tools",
+        whyMatch: "Behind-the-scenes filming content needs clear audio.",
+        dealType: "gifted",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Local coworking space",
+        category: "Local",
+        whyMatch: "Community and filming-day content fit a local partner.",
+        dealType: "paid",
+        sizeFit: "Micro",
+        contactHint: "Research local partnerships page",
+      },
+      {
+        brand: "Beverage brand (non-alcohol)",
+        category: "Lifestyle",
+        whyMatch: "Desk-day and filming rituals are weekly formats.",
+        dealType: "affiliate",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Skincare basics brand",
+        category: "Lifestyle",
+        whyMatch: "Routine content without medical claims.",
+        dealType: "gifted",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Email newsletter tool",
+        category: "Creator tools",
+        whyMatch: "Audience growth tips include owned channels.",
+        dealType: "affiliate",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Lighting kit brand",
+        category: "Creator tools",
+        whyMatch: "Setup tours and gear explainers are signature formats.",
+        dealType: "paid",
+        sizeFit: "Micro",
+        contactHint: "Research creator portal",
+      },
+    ],
+    pitches: [
+      {
+        id: "cp1",
+        brand: "Creator toolkit brand",
+        channel: "email",
+        status: "sent",
+        subject: "Personal brand × toolkit partnership",
+        body: "Hi — I'm Demo Creator (@democreator). Draft only, never auto-sent.",
+        followUp: "Circling back on collaborating.",
+        personalizationNotes: "Lead with one-liner and audience fit",
+        sentAt: "2026-02-01T15:00:00Z",
+        followUpAt: "2026-02-08T15:00:00Z",
+        dealValue: 1200,
+      },
+      {
+        id: "cp2",
+        brand: "Productivity app",
+        channel: "dm",
+        status: "draft",
+        body: "Quick DM draft about a consistency series — you send it.",
+        followUp: "Bump in 5–7 days.",
+        personalizationNotes: "Keep it short",
+      },
+      {
+        id: "cp3",
+        brand: "Online course platform",
+        channel: "email",
+        status: "replied",
+        subject: "Teaching series idea",
+        body: "Draft email about a short teaching series.",
+        followUp: "Share rate range if they ask.",
+        personalizationNotes: "Cite proof points",
+        sentAt: "2026-01-20T12:00:00Z",
+        dealValue: 800,
+      },
+      {
+        id: "cp4",
+        brand: "Local coworking space",
+        channel: "email",
+        status: "negotiating",
+        subject: "Filming day partnership",
+        body: "Draft about a local filming-day collab.",
+        followUp: "Confirm deliverables.",
+        personalizationNotes: "Local fit",
+        dealValue: 500,
+      },
+      {
+        id: "cp5",
+        brand: "Audio gear brand",
+        channel: "dm",
+        status: "deal",
+        body: "Gifted mic for setup tour — draft.",
+        followUp: "Ship address offline.",
+        personalizationNotes: "Gifted first",
+        dealValue: 350,
+      },
+      {
+        id: "cp6",
+        brand: "Skincare basics brand",
+        channel: "email",
+        status: "declined",
+        subject: "Routine series",
+        body: "Draft that was declined — kept for history.",
+        followUp: "—",
+        personalizationNotes: "Not a fit",
+      },
+      {
+        id: "cp7",
+        brand: "Notebook brand",
+        channel: "email",
+        status: "sent",
+        subject: "Story planning series",
+        body: "Draft pitch for a planning notebook.",
+        followUp: "Follow up next week.",
+        personalizationNotes: "Lifestyle",
+        sentAt: "2026-02-10T12:00:00Z",
+        followUpAt: "2026-02-17T12:00:00Z",
+      },
+      {
+        id: "cp8",
+        brand: "Email newsletter tool",
+        channel: "dm",
+        status: "replied",
+        body: "DM draft about owned-audience tips.",
+        followUp: "Send media kit link.",
+        personalizationNotes: "Tools",
+      },
+    ],
+    mediaKit: {
+      contactEmail: "hello@democreator.example",
+      contactHandle: "@democreator",
+      showRates: true,
+      showProof: true,
     },
-    "ideas": [
-      {
-        "id": "m-i1",
-        "generationId": "m-g1",
-        "createdAt": "2025-11-01T12:00:00Z",
-        "title": "Night-shift reset in 12 minutes",
-        "hook": "I finish work at 7am and still train.",
-        "outline": [
-          "Clock-out hook",
-          "12-min circuit",
-          "Save for tomorrow"
-        ],
-        "caption": "Night shift? You still have twelve minutes. Save this.",
-        "hashtags": [
-          "#BusyBeginner",
-          "#12MinWorkout",
-          "#NightShift",
-          "#NoGym",
-          "#MayaMoves",
-          "#HabitOverHype",
-          "#ApartmentWorkout",
-          "#FitnessTok",
-          "#BeginnerFriendly",
-          "#AustinFitness"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Origin story + short-session pillar",
-        "saved": true
-      },
-      {
-        "id": "m-i2",
-        "generationId": "m-g1",
-        "createdAt": "2025-11-01T12:00:00Z",
-        "title": "Apartment living-room circuit",
-        "hook": "No gym. No excuses. One mat.",
-        "outline": [
-          "Show small space",
-          "3 moves",
-          "Finisher"
-        ],
-        "caption": "Living room only. Three moves. Twelve minutes.",
-        "hashtags": [
-          "#ApartmentWorkout",
-          "#NoGymRequired",
-          "#12MinWorkout",
-          "#BusyBeginner",
-          "#MayaMoves",
-          "#HomeFitness",
-          "#MicroWorkout",
-          "#Consistency",
-          "#FitnessTok",
-          "#Beginners"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "No-gym value + beginner audience",
-        "saved": true
-      },
-      {
-        "id": "m-i3",
-        "generationId": "m-g1",
-        "createdAt": "2026-01-05T12:00:00Z",
-        "title": "Busy calendar = shorter plan",
-        "hook": "If your plan needs an hour, you will skip it.",
-        "outline": [
-          "Calendar fail",
-          "12-min fix",
-          "Challenge CTA"
-        ],
-        "caption": "Stop planning workouts you will skip. Try twelve.",
-        "hashtags": [
-          "#TimePoor",
-          "#12MinWorkout",
-          "#HabitBuilding",
-          "#BusyBeginner",
-          "#MayaMoves",
-          "#FitnessTips",
-          "#WorkoutTok",
-          "#NoGuilt",
-          "#Consistency",
-          "#AustinTX"
-        ],
-        "format": "Reel",
-        "whyItFits": "Pain point: no time",
-        "saved": true
-      },
-      {
-        "id": "m-i4",
-        "generationId": "m-g1",
-        "createdAt": "2026-01-05T12:00:00Z",
-        "title": "Nurse tip: warm-up that fits scrubs life",
-        "hook": "What I learned leaving night shifts.",
-        "outline": [
-          "Hospital habit",
-          "Transfer to home",
-          "Demo"
-        ],
-        "caption": "Hospital habits that still work at home.",
-        "hashtags": [
-          "#NurseLife",
-          "#NightShift",
-          "#12MinWorkout",
-          "#MayaMoves",
-          "#HealthTok",
-          "#BeginnerFriendly",
-          "#PracticalFitness",
-          "#Wellness",
-          "#Habit",
-          "#Austin"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Nurse credibility proof",
-        "saved": false
-      },
-      {
-        "id": "m-i5",
-        "generationId": "m-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Beginner form check: squat",
-        "hook": "If your knees cave, pause here.",
-        "outline": [
-          "Common mistake",
-          "Cue",
-          "3 reps"
-        ],
-        "caption": "Knees cave? Fix this cue before you load.",
-        "hashtags": [
-          "#FormCheck",
-          "#SquatTips",
-          "#BusyBeginner",
-          "#MayaMoves",
-          "#FitnessEducation",
-          "#BeginnerFriendly",
-          "#12MinWorkout",
-          "#NoGym",
-          "#StrengthBasics",
-          "#FitTok"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Beginner-first teaching",
-        "saved": false
-      },
-      {
-        "id": "m-i6",
-        "generationId": "m-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Post-shift hydration myth",
-        "hook": "Coffee is not a recovery plan.",
-        "outline": [
-          "Bad habit",
-          "Swap",
-          "CTA"
-        ],
-        "caption": "Swap the third coffee for this recovery habit.",
-        "hashtags": [
-          "#Recovery",
-          "#Hydration",
-          "#NightShift",
-          "#MayaMoves",
-          "#WellnessTok",
-          "#BusyBeginner",
-          "#HabitOverHype",
-          "#FitnessTips",
-          "#AustinFitness",
-          "#Creator"
-        ],
-        "format": "Carousel",
-        "whyItFits": "Wellness brand-fit categories",
-        "saved": false
-      },
-      {
-        "id": "m-i7",
-        "generationId": "m-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Three moves for desk days",
-        "hook": "Sitting 8 hours? Stand for twelve minutes.",
-        "outline": [
-          "Desk pain",
-          "Standing circuit",
-          "Save"
-        ],
-        "caption": "Desk day antidote: twelve standing minutes.",
-        "hashtags": [
-          "#DeskWorkout",
-          "#OfficeFitness",
-          "#12MinWorkout",
-          "#BusyBeginner",
-          "#MayaMoves",
-          "#Mobility",
-          "#NoGym",
-          "#WorkFromHome",
-          "#Habit",
-          "#FitTok"
-        ],
-        "format": "Reel",
-        "whyItFits": "Working professionals audience",
-        "saved": false
-      },
-      {
-        "id": "m-i8",
-        "generationId": "m-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Consistency streak tracker",
-        "hook": "Miss a day? Restart in twelve minutes.",
-        "outline": [
-          "Guilt myth",
-          "Tiny restart",
-          "Streak CTA"
-        ],
-        "caption": "Missed yesterday? Restart today in twelve.",
-        "hashtags": [
-          "#Consistency",
-          "#HabitTracker",
-          "#BusyBeginner",
-          "#MayaMoves",
-          "#NoGuilt",
-          "#12MinWorkout",
-          "#FitnessMotivation",
-          "#Beginners",
-          "#Austin",
-          "#TikTokFitness"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Consistency over intensity value",
-        "saved": false
-      },
-      {
-        "id": "m-i9",
-        "generationId": "m-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Brand day: activewear that moves",
-        "hook": "What I wear when I train in an apartment.",
-        "outline": [
-          "Fit check",
-          "Why it works",
-          "Honest note"
-        ],
-        "caption": "Apartment training kit — what actually moves with me.",
-        "hashtags": [
-          "#Activewear",
-          "#FitCheck",
-          "#MayaMoves",
-          "#12MinWorkout",
-          "#CreatorCollab",
-          "#BusyBeginner",
-          "#NoGym",
-          "#AustinCreator",
-          "#FitnessTok",
-          "#HonestReview"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Activewear brand-fit",
-        "saved": false
-      },
-      {
-        "id": "m-i10",
-        "generationId": "m-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Sunday prep: 12-min menu",
-        "hook": "Plan three short sessions, not a perfect week.",
-        "outline": [
-          "Sunday board",
-          "3 slots",
-          "Encourage"
-        ],
-        "caption": "Sunday plan: three twelve-minute sessions. That is enough.",
-        "hashtags": [
-          "#SundayPrep",
-          "#WeeklyPlan",
-          "#12MinWorkout",
-          "#BusyBeginner",
-          "#MayaMoves",
-          "#HabitBuilding",
-          "#FitnessTok",
-          "#BeginnerFriendly",
-          "#Consistency",
-          "#NoGym"
-        ],
-        "format": "Carousel",
-        "whyItFits": "Habit framing for beginners",
-        "saved": false
-      }
-    ],
-    "brandMatches": [
-      {
-        "brand": "Gymshark",
-        "category": "Activewear",
-        "whyMatch": "Beginner-first activewear fits apartment circuits and 18k micro audience.",
-        "dealType": "paid",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Whoop",
-        "category": "Wellness",
-        "whyMatch": "Recovery story after night shifts pairs cleanly with wearable coaching.",
-        "dealType": "gifted",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Liquid I.V.",
-        "category": "Activewear",
-        "whyMatch": "Hydration after shifts is a weekly content pillar for busy beginners.",
-        "dealType": "affiliate",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Nike Training Club",
-        "category": "Wellness",
-        "whyMatch": "Short guided sessions match the 12-minute habit promise.",
-        "dealType": "ambassador",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Therabody",
-        "category": "Activewear",
-        "whyMatch": "Recovery tools for nurses and desk workers — soft paid entry.",
-        "dealType": "paid",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Olipop",
-        "category": "Wellness",
-        "whyMatch": "Low-hype wellness drink for creators who skip crash diets.",
-        "dealType": "gifted",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Ritual",
-        "category": "Activewear",
-        "whyMatch": "Practical daily wellness for working professionals in the audience.",
-        "dealType": "affiliate",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Alo Moves",
-        "category": "Wellness",
-        "whyMatch": "App workouts for no-gym beginners align with signature content.",
-        "dealType": "ambassador",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Local physio",
-        "category": "Activewear",
-        "whyMatch": "Austin clinic partnership for form checks and gifted sessions.",
-        "dealType": "paid",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      },
-      {
-        "brand": "Lululemon",
-        "category": "Wellness",
-        "whyMatch": "Premium activewear for living-room training — ambassador track.",
-        "dealType": "gifted",
-        "sizeFit": "Micro",
-        "contactHint": "Research creator portal"
-      }
-    ],
-    "pitches": [
-      {
-        "id": "mp1",
-        "brand": "Gymshark",
-        "channel": "email",
-        "status": "sent",
-        "subject": "12-min × Gymshark",
-        "body": "Hi — I'm Maya (@mayamoves). Draft only, never auto-sent.",
-        "followUp": "Circling back.",
-        "personalizationNotes": "Lead with nurse origin",
-        "sentAt": "2026-02-01T15:00:00Z",
-        "followUpAt": "2026-02-08T15:00:00Z",
-        "dealValue": 1200
-      },
-      {
-        "id": "mp2",
-        "brand": "Liquid I.V.",
-        "channel": "dm",
-        "status": "replied",
-        "body": "Gifted collab idea.",
-        "followUp": "Checking in.",
-        "personalizationNotes": "Casual",
-        "sentAt": "2026-01-20T12:00:00Z",
-        "dealValue": 0
-      },
-      {
-        "id": "mp3",
-        "brand": "Whoop",
-        "channel": "email",
-        "status": "negotiating",
-        "subject": "Habit tracking",
-        "body": "Draft pitch.",
-        "followUp": "Happy to chat.",
-        "personalizationNotes": "Habit",
-        "sentAt": "2026-01-28T10:00:00Z",
-        "dealValue": 1800
-      },
-      {
-        "id": "mp4",
-        "brand": "Therabody",
-        "channel": "email",
-        "status": "deal",
-        "subject": "Recovery",
-        "body": "Accepted.",
-        "followUp": "",
-        "personalizationNotes": "",
-        "sentAt": "2025-12-10T09:00:00Z",
-        "dealValue": 2500
-      },
-      {
-        "id": "mp5",
-        "brand": "Olipop",
-        "channel": "dm",
-        "status": "draft",
-        "body": "Draft wellness pitch.",
-        "followUp": "In 6 days.",
-        "personalizationNotes": ""
-      },
-      {
-        "id": "mp6",
-        "brand": "Ritual",
-        "channel": "email",
-        "status": "declined",
-        "subject": "Affiliate",
-        "body": "Intro.",
-        "followUp": "",
-        "personalizationNotes": "",
-        "sentAt": "2025-11-02T14:00:00Z"
-      },
-      {
-        "id": "mp7",
-        "brand": "Nike Training Club",
-        "channel": "email",
-        "status": "sent",
-        "subject": "Beginner series",
-        "body": "Series idea.",
-        "followUp": "Following up.",
-        "personalizationNotes": "App",
-        "sentAt": "2026-02-05T16:00:00Z",
-        "followUpAt": "2026-02-12T16:00:00Z",
-        "dealValue": 900
-      },
-      {
-        "id": "mp8",
-        "brand": "Austin Physio",
-        "channel": "dm",
-        "status": "replied",
-        "body": "Local form-check lives.",
-        "followUp": "Coffee?",
-        "personalizationNotes": "Local",
-        "sentAt": "2026-01-15T11:00:00Z",
-        "dealValue": 300
-      }
-    ],
-    "mediaKit": {
-      "contactEmail": "hello@mayamoves.example",
-      "contactHandle": "@mayamoves",
-      "showRates": true,
-      "showProof": true
-    },
-    "mediaKitPublic": true
+    mediaKitPublic: true,
   },
-  "jordan": {
-    "key": "jordan",
-    "profile": {
-      "id": "demo-jordan",
-      "fullName": "Jordan Reyes",
-      "handle": "jreyes_hoops",
-      "userType": "athlete",
-      "platform": "instagram",
-      "niche": "basketball",
-      "city": "San Antonio, TX",
-      "sport": "Basketball",
-      "position": "Point guard",
-      "team": "Westfield High",
-      "classYear": 2027,
-      "level": "HS",
-      "isMinor": true,
-      "guardianEmail": "parent@reyes.example",
-      "followers": 2100,
-      "avgViews": 4800,
-      "engagementRate": 8.1,
-      "plan": "free",
-      "referralCode": "jordan5510",
-      "referredBy": null,
-      "isAdmin": false,
-      "planSource": null,
-      "proUntil": null,
-      "onboardedAt": "2026-02-01T12:00:00Z"
+  athlete: {
+    key: "athlete",
+    profile: {
+      id: "demo-athlete",
+      fullName: "Demo Athlete",
+      handle: "demoathlete",
+      userType: "athlete",
+      platform: "instagram",
+      niche: "sports",
+      city: "Anytown",
+      sport: "Basketball",
+      position: "Point guard",
+      team: "Sample High",
+      classYear: 2027,
+      level: "HS",
+      isMinor: true,
+      guardianEmail: "guardian@example.com",
+      followers: 2100,
+      avgViews: 4800,
+      engagementRate: 8.1,
+      plan: "free",
+      referralCode: "athlete2002",
+      referredBy: null,
+      isAdmin: false,
+      planSource: null,
+      proUntil: null,
+      onboardedAt: "2026-02-01T12:00:00Z",
     },
-    "sources": [
+    sources: [
       {
-        "id": "j1",
-        "kind": "url",
-        "url": "https://www.instagram.com/jreyes_hoops",
-        "title": "IG",
-        "rawText": "PG · Westfield · 2027",
-        "confirmed": true
+        id: "a1",
+        kind: "url",
+        url: "https://www.instagram.com/demoathlete",
+        title: "IG",
+        rawText: "Sample High · point guard · class of 2027",
+        confirmed: true,
       },
       {
-        "id": "j2",
-        "kind": "paste",
-        "title": "Story",
-        "rawText": "Smallest kid → assists-first point guard.",
-        "confirmed": true
-      }
+        id: "a2",
+        kind: "paste",
+        title: "Bio",
+        rawText: "Building a personal brand around work ethic and team-first play.",
+        confirmed: true,
+      },
     ],
-    "searchResults": [
+    searchResults: [
       {
-        "url": "https://sa-sports.example/reyes",
-        "title": "Westfield's Reyes",
-        "snippet": "Junior PG Jordan Reyes.",
-        "type": "feature",
-        "likely_about_user": 0.91,
-        "reason": "School+sport",
-        "confirmed": true
+        url: "https://localsports.example/sample-high-preview",
+        title: "Sample High season preview",
+        snippet: "Mention of the starting point guard.",
+        type: "article",
+        likely_about_user: 0.8,
+        reason: "Team and position match.",
+        confirmed: true,
       },
       {
-        "url": "https://maxpreps.example/reyes",
-        "title": "MaxPreps profile",
-        "snippet": "Westfield stats.",
-        "type": "other",
-        "likely_about_user": 0.85,
-        "reason": "Roster",
-        "confirmed": true
+        url: "https://hudl.example/demoathlete",
+        title: "Highlight reel",
+        snippet: "Public highlight link.",
+        type: "feature",
+        likely_about_user: 0.9,
+        reason: "Handle match.",
+        confirmed: true,
       },
       {
-        "url": "https://news.example/soccer",
-        "title": "Jordan Reyes soccer",
-        "snippet": "Different athlete.",
-        "type": "article",
-        "likely_about_user": 0.18,
-        "reason": "Name only",
-        "confirmed": false
+        url: "https://news.example/other-athlete",
+        title: "Different athlete, same sport",
+        snippet: "Unrelated — leave unchecked.",
+        type: "other",
+        likely_about_user: 0.15,
+        reason: "Different school.",
       },
       {
-        "url": "https://podcast.example/unclear",
-        "title": "Texas Hoops guest?",
-        "snippet": "Unclear.",
-        "type": "podcast",
-        "likely_about_user": 0.4,
-        "reason": "Low confidence",
-        "confirmed": false
-      }
+        url: "https://directory.example/athlete-listing",
+        title: "Athlete directory",
+        snippet: "Thin listing.",
+        type: "social",
+        likely_about_user: 0.4,
+        reason: "Low confidence.",
+      },
     ],
-    "story": {
-      "oneLiner": "High school point guard turning film study and assists into a personal brand for NIL",
-      "shortBio": "Westfield HS PG (2027). Assists-first. Open to local NIL that fits school rules.",
-      "aboutMe": "I grew up as the smallest kid in every gym and learned to win with vision. As Westfield's point guard I care about making teammates better — and building a brand around work ethic for NIL that fits who I am.",
-      "origin": "Cut from middle-school AAU, I spent a year on handles and film.",
-      "values": [
-        "Team first",
-        "Film & preparation",
-        "Community",
-        "Academic balance"
-      ],
-      "audience": {
-        "who": "Young players, local fans, parents",
-        "painPoints": [
-          "Flash over fundamentals",
-          "Unclear NIL"
-        ],
-        "whyTheyFollow": "Real skill work"
+    story: {
+      oneLiner:
+        "High school point guard building a personal brand around team-first play",
+      shortBio:
+        "Sample High PG (2027). Open to local partnerships that fit school rules.",
+      aboutMe:
+        "I grew up learning to win with vision and work rate. As Sample High's point guard I care about making teammates better — and building a personal brand that matches that story. Any deal has to fit school and association rules; a parent or guardian reviews what I sign.",
+      origin: "Started as the smallest kid in the gym and learned to lead with assists.",
+      values: ["Team first", "Work ethic", "Community", "Humility"],
+      audience: {
+        who: "Local fans, classmates, and youth players",
+        painPoints: ["Unclear NIL rules", "Finding brand fit"],
+        whyTheyFollow: "Film, hustle, and a grounded voice",
       },
-      "signatureContent": [
-        "Film breakdowns",
-        "Handle drills",
-        "Community courts"
+      signatureContent: [
+        "Practice clips",
+        "Film study notes",
+        "Community appearances",
+        "Training habits",
       ],
-      "proofPoints": [
+      proofPoints: [
         {
-          "text": "11.4 PPG / 6.2 APG / 42% 3PT"
+          text: "Starting point guard — Sample High",
+          sourceUrl: "https://localsports.example/sample-high-preview",
         },
         {
-          "text": "SA Sports feature",
-          "sourceUrl": "https://sa-sports.example/reyes"
+          text: "Public highlight reel",
+          sourceUrl: "https://hudl.example/demoathlete",
         },
-        {
-          "text": "Summer league MVP 2025"
-        }
       ],
-      "brandFit": {
-        "categories": [
-          "Local businesses",
-          "Sports gear",
-          "Nutrition"
-        ],
-        "avoid": [
-          "Alcohol",
-          "Gambling"
-        ]
+      brandFit: {
+        categories: ["Local business", "Sports gear", "Nutrition", "Training apps"],
+        avoid: ["Alcohol", "Gambling"],
       },
-      "confidence": "medium",
-      "missingInfo": [
-        "Confirm NIL categories with athletic dept"
-      ]
-    },
-    "storyConfirmed": true,
-    "voice": {
-      "toneWords": [
-        "humble",
-        "focused",
-        "clear"
+      confidence: "medium",
+      missingInfo: [
+        "Confirm NIL categories with athletic dept",
+        "Guardian review process",
       ],
-      "sentenceLength": "medium",
-      "emojiUse": "none",
-      "phrases": [
-        "Film doesn't lie.",
-        "Process over hype."
+    },
+    storyConfirmed: true,
+    voice: {
+      toneWords: ["humble", "direct", "team-first"],
+      sentenceLength: "short",
+      emojiUse: "none",
+      phrases: ["team first", "next play", "show up"],
+      avoid: ["Trash talk brands", "Legal advice"],
+    },
+    ideas: Array.from({ length: 8 }, (_, i) => ({
+      id: `ai${i + 1}`,
+      generationId: "ag1",
+      createdAt: "2026-02-01T12:00:00Z",
+      title: [
+        "Film study Friday",
+        "Assist of the week",
+        "Community court day",
+        "Training habit reel",
+        "Team values post",
+        "Local partner thank-you",
+        "Pre-game routine",
+        "What NIL means to me",
+      ][i],
+      hook: "Keep it simple and on-brand.",
+      outline: ["Clip", "Lesson", "CTA"],
+      caption: "Draft caption — guardian can review. #AthleteBrand #TeamFirst",
+      hashtags: [
+        "#AthleteBrand",
+        "#TeamFirst",
+        "#HighSchoolSports",
+        "#PersonalBrand",
+        "#NIL",
+        "#Training",
+        "#Community",
+        "#SampleHigh",
       ],
-      "avoid": [
-        "Guaranteed D1"
-      ]
+      format: "reel",
+      whyItFits: "Sports-journey pillar",
+      saved: i < 2,
+    })),
+    brandMatches: [
+      {
+        brand: "Local sporting goods",
+        category: "Local business",
+        whyMatch: "Local NIL partner already in community orbit.",
+        dealType: "gifted",
+        sizeFit: "Nano",
+        contactHint: "Ask athletic dept before outreach",
+      },
+      {
+        brand: "Neighborhood smoothie shop",
+        category: "Local business",
+        whyMatch: "Recovery and team hangouts are natural formats.",
+        dealType: "gifted",
+        sizeFit: "Nano",
+        contactHint: "In-person intro with guardian",
+      },
+      {
+        brand: "Youth training app",
+        category: "Training apps",
+        whyMatch: "Film-study content maps to skill apps.",
+        dealType: "affiliate",
+        sizeFit: "Nano",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Sports nutrition (age-appropriate)",
+        category: "Nutrition",
+        whyMatch: "Training habit content — no medical claims.",
+        dealType: "gifted",
+        sizeFit: "Nano",
+        contactHint: "Confirm school rules first",
+      },
+      {
+        brand: "Local camp / clinic",
+        category: "Local business",
+        whyMatch: "Appearances and lessons fit athlete deal types.",
+        dealType: "paid",
+        sizeFit: "Nano",
+        contactHint: "Athletic dept checklist",
+      },
+      {
+        brand: "Team apparel shop",
+        category: "Sports gear",
+        whyMatch: "Community and school-spirit content.",
+        dealType: "ambassador",
+        sizeFit: "Nano",
+        contactHint: "Research local contact",
+      },
+      {
+        brand: "Recovery / mobility brand",
+        category: "Sports gear",
+        whyMatch: "Training recovery without overclaiming.",
+        dealType: "gifted",
+        sizeFit: "Nano",
+        contactHint: "Research creator portal",
+      },
+      {
+        brand: "Community foundation",
+        category: "Local business",
+        whyMatch: "Appearances that match values.",
+        dealType: "paid",
+        sizeFit: "Nano",
+        contactHint: "Guardian + school review",
+      },
+    ],
+    pitches: [
+      {
+        id: "ap1",
+        brand: "Local sporting goods",
+        channel: "email",
+        status: "draft",
+        subject: "Local partnership idea",
+        body: "Hi — Demo Athlete (@demoathlete). Draft only; guardian reviews before send.",
+        followUp: "Follow up after school approval.",
+        personalizationNotes: "NIL checklist first",
+      },
+      {
+        id: "ap2",
+        brand: "Neighborhood smoothie shop",
+        channel: "dm",
+        status: "sent",
+        body: "Short DM draft about a team hangout post.",
+        followUp: "Bump gently.",
+        personalizationNotes: "Local",
+        sentAt: "2026-02-05T12:00:00Z",
+      },
+      {
+        id: "ap3",
+        brand: "Youth training app",
+        channel: "email",
+        status: "replied",
+        subject: "Film study series",
+        body: "Draft about a skill-tip series.",
+        followUp: "Share media kit when Pro unlocks.",
+        personalizationNotes: "Training",
+      },
+      {
+        id: "ap4",
+        brand: "Local camp / clinic",
+        channel: "email",
+        status: "negotiating",
+        subject: "Appearance",
+        body: "Draft appearance pitch.",
+        followUp: "Confirm rate and guardian sign-off.",
+        personalizationNotes: "Appearance",
+        dealValue: 200,
+      },
+    ],
+    mediaKit: {
+      contactEmail: "bookings@demoathlete.example",
+      contactHandle: "@demoathlete",
+      showRates: true,
+      showProof: true,
+      sportsProfile: {
+        sport: "Basketball",
+        position: "Point guard",
+        team: "Sample High",
+        stats: ["Assists-first", "Starting PG", "Class of 2027"],
+        highlights: ["https://hudl.example/demoathlete"],
+      },
     },
-    "ideas": [
-      {
-        "id": "j-i1",
-        "generationId": "j-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Film does not lie: closeout footwork",
-        "hook": "Watch my left foot on this closeout.",
-        "outline": [
-          "Clip",
-          "Mistake",
-          "Fix"
-        ],
-        "caption": "Film does not lie. Left foot on the closeout.",
-        "hashtags": [
-          "#FilmSession",
-          "#Basketball",
-          "#NIL",
-          "#JordanReyes",
-          "#HoopsTok",
-          "#Footwork",
-          "#HighSchoolHoops",
-          "#Process",
-          "#SanAntonio",
-          "#BasketballTips"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Film breakdown signature content",
-        "saved": true
-      },
-      {
-        "id": "j-i2",
-        "generationId": "j-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Handle drill: two-ball chaos",
-        "hook": "If you can keep both alive, game pace feels slow.",
-        "outline": [
-          "Setup",
-          "30s drill",
-          "Challenge"
-        ],
-        "caption": "Two-ball chaos. Thirty seconds. Tag a teammate.",
-        "hashtags": [
-          "#HandleDrills",
-          "#BasketballTraining",
-          "#NIL",
-          "#JordanReyes",
-          "#BallHandling",
-          "#Hoops",
-          "#ProcessOverHype",
-          "#SAHoops",
-          "#Athlete",
-          "#TikTokSports"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Handle drills content pillar",
-        "saved": true
-      },
-      {
-        "id": "j-i3",
-        "generationId": "j-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Community court: pay it forward",
-        "hook": "Same court. Different kids every summer.",
-        "outline": [
-          "Court open",
-          "Drill share",
-          "Invite"
-        ],
-        "caption": "Community court reps. Come get better with us.",
-        "hashtags": [
-          "#CommunityCourts",
-          "#PayItForward",
-          "#Basketball",
-          "#NIL",
-          "#JordanReyes",
-          "#SanAntonio",
-          "#YouthSports",
-          "#HoopsCulture",
-          "#AthleteCreator",
-          "#Local"
-        ],
-        "format": "Reel",
-        "whyItFits": "Community courts signature",
-        "saved": true
-      },
-      {
-        "id": "j-i4",
-        "generationId": "j-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Stats vs film: 42% three",
-        "hook": "The percentage is nice. The form is the work.",
-        "outline": [
-          "Stat card",
-          "Form cue",
-          "Rep"
-        ],
-        "caption": "42% from three starts with form, not luck.",
-        "hashtags": [
-          "#ThreePoint",
-          "#FilmSession",
-          "#Basketball",
-          "#NIL",
-          "#JordanReyes",
-          "#HoopsTok",
-          "#ShootingForm",
-          "#Process",
-          "#Athlete",
-          "#HighSchoolBB"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Proof points + film teaching",
-        "saved": false
-      },
-      {
-        "id": "j-i5",
-        "generationId": "j-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Pre-game fuel without the hype",
-        "hook": "What I actually eat before tip.",
-        "outline": [
-          "Plate",
-          "Why",
-          "Avoid claim"
-        ],
-        "caption": "Pre-game fuel. No miracle claims — just what works.",
-        "hashtags": [
-          "#AthleteNutrition",
-          "#PreGame",
-          "#NIL",
-          "#JordanReyes",
-          "#BasketballLife",
-          "#SportsNutrition",
-          "#Process",
-          "#SAHoops",
-          "#Honest",
-          "#AthleteCreator"
-        ],
-        "format": "Carousel",
-        "whyItFits": "Nutrition brand-fit, avoids overclaim",
-        "saved": false
-      },
-      {
-        "id": "j-i6",
-        "generationId": "j-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Local shop spotlight",
-        "hook": "Support that kept our summer league running.",
-        "outline": [
-          "Shop intro",
-          "Why local",
-          "Thank"
-        ],
-        "caption": "Local partners make summer league possible.",
-        "hashtags": [
-          "#LocalBusiness",
-          "#NIL",
-          "#SanAntonio",
-          "#JordanReyes",
-          "#Community",
-          "#Hoops",
-          "#Athlete",
-          "#SupportLocal",
-          "#Basketball",
-          "#Creator"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Local businesses brand-fit",
-        "saved": false
-      },
-      {
-        "id": "j-i7",
-        "generationId": "j-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Gear check: shoes that survive courts",
-        "hook": "Outdoor concrete is ruthless.",
-        "outline": [
-          "Wear test",
-          "Grip",
-          "Honest"
-        ],
-        "caption": "Outdoor courts destroy shoes. Here is what held up.",
-        "hashtags": [
-          "#HoopsGear",
-          "#BasketballShoes",
-          "#NIL",
-          "#JordanReyes",
-          "#SportsGear",
-          "#HonestReview",
-          "#SAHoops",
-          "#AthleteCreator",
-          "#Basketball",
-          "#Process"
-        ],
-        "format": "Reel",
-        "whyItFits": "Sports gear category",
-        "saved": false
-      },
-      {
-        "id": "j-i8",
-        "generationId": "j-g1",
-        "createdAt": "2026-02-01T12:00:00Z",
-        "title": "Summer league MVP mindset",
-        "hook": "MVP is a week of boring habits.",
-        "outline": [
-          "Habit list",
-          "Film",
-          "Rest"
-        ],
-        "caption": "Summer league MVP was boring habits stacked.",
-        "hashtags": [
-          "#SummerLeague",
-          "#MVP",
-          "#NIL",
-          "#JordanReyes",
-          "#ProcessOverHype",
-          "#Basketball",
-          "#HoopsTok",
-          "#Athlete",
-          "#Mindset",
-          "#SanAntonio"
-        ],
-        "format": "TikTok video",
-        "whyItFits": "Achievement proof + humble voice",
-        "saved": false
-      }
-    ],
-    "brandMatches": [
-      {
-        "brand": "Local sporting goods",
-        "category": "Local/sports",
-        "whyMatch": "Local NIL partner already in community-court orbit.",
-        "dealType": "gifted",
-        "sizeFit": "Starter/local",
-        "contactHint": "Owner DM / research"
-      },
-      {
-        "brand": "Smoothie shop",
-        "category": "Local/sports",
-        "whyMatch": "Neighborhood fuel content with guardian-safe messaging.",
-        "dealType": "paid",
-        "sizeFit": "Starter/local",
-        "contactHint": "Owner DM / research"
-      },
-      {
-        "brand": "Under Armour",
-        "category": "Local/sports",
-        "whyMatch": "Sports gear reviews from outdoor court wear-tests.",
-        "dealType": "affiliate",
-        "sizeFit": "Starter/local",
-        "contactHint": "Owner DM / research"
-      },
-      {
-        "brand": "Gatorade",
-        "category": "Local/sports",
-        "whyMatch": "Pre-game fuel content without alcohol/gambling conflicts.",
-        "dealType": "gifted",
-        "sizeFit": "Starter/local",
-        "contactHint": "Owner DM / research"
-      },
-      {
-        "brand": "HomeCourt",
-        "category": "Local/sports",
-        "whyMatch": "Training app that fits film + drill teaching style.",
-        "dealType": "gifted",
-        "sizeFit": "Starter/local",
-        "contactHint": "Owner DM / research"
-      },
-      {
-        "brand": "Youth league",
-        "category": "Local/sports",
-        "whyMatch": "Camp/clinic ambassador angle for community courts.",
-        "dealType": "paid",
-        "sizeFit": "Starter/local",
-        "contactHint": "Owner DM / research"
-      },
-      {
-        "brand": "Shoe reseller",
-        "category": "Local/sports",
-        "whyMatch": "Outdoor court wear-tests for honest gear content.",
-        "dealType": "affiliate",
-        "sizeFit": "Starter/local",
-        "contactHint": "Owner DM / research"
-      },
-      {
-        "brand": "Protein bar",
-        "category": "Local/sports",
-        "whyMatch": "Nutrition fit without alcohol/gambling conflicts.",
-        "dealType": "gifted",
-        "sizeFit": "Starter/local",
-        "contactHint": "Owner DM / research"
-      }
-    ],
-    "pitches": [
-      {
-        "id": "jp1",
-        "brand": "Neighborhood smoothie shop",
-        "channel": "dm",
-        "status": "sent",
-        "body": "Team smoothie Reel — parent will co-sign.",
-        "followUp": "Checking in.",
-        "personalizationNotes": "Guardian",
-        "sentAt": "2026-02-10T18:00:00Z",
-        "followUpAt": "2026-02-17T18:00:00Z",
-        "dealValue": 0
-      },
-      {
-        "id": "jp2",
-        "brand": "Local sporting goods",
-        "channel": "email",
-        "status": "draft",
-        "subject": "Camp + gear",
-        "body": "Draft.",
-        "followUp": "In 6 days.",
-        "personalizationNotes": ""
-      },
-      {
-        "id": "jp3",
-        "brand": "City youth league",
-        "channel": "email",
-        "status": "replied",
-        "subject": "Skills clinic",
-        "body": "Saturday clinic.",
-        "followUp": "",
-        "personalizationNotes": "Appearance",
-        "sentAt": "2026-02-01T14:00:00Z",
-        "dealValue": 150
-      },
-      {
-        "id": "jp4",
-        "brand": "HomeCourt",
-        "channel": "dm",
-        "status": "declined",
-        "body": "Affiliate intro.",
-        "followUp": "",
-        "personalizationNotes": "",
-        "sentAt": "2026-01-05T12:00:00Z"
-      }
-    ],
-    "mediaKit": {
-      "contactEmail": "bookings@jreyes.example",
-      "contactHandle": "@jreyes_hoops",
-      "showRates": true,
-      "showProof": true,
-      "sportsProfile": {
-        "sport": "Basketball",
-        "position": "Point guard",
-        "team": "Westfield High",
-        "stats": [
-          "11.4 PPG",
-          "6.2 APG",
-          "42% 3PT"
-        ],
-        "highlights": [
-          "https://hudl.example/jreyes"
-        ]
-      }
-    },
-    "mediaKitPublic": true
-  }
-} as unknown as Record<PersonaKey, DemoPersona>;
+    mediaKitPublic: false,
+  },
+};
 
-export const DEFAULT_PERSONA: PersonaKey = "maya";
+export const DEFAULT_PERSONA: PersonaKey = "creator";
 
 export function clonePersona(key: PersonaKey): DemoPersona {
   return structuredClone(PERSONAS[key]);

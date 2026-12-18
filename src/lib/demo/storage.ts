@@ -1,8 +1,8 @@
 import { clonePersona, DEFAULT_PERSONA, type PersonaKey } from "./personas";
 import type { DemoPersona } from "./types";
 
-const PERSONA_KEY = "storyline.demo.persona";
-const STATE_KEY = "storyline.demo.state";
+const PERSONA_KEY = "storyline.demo.persona.v2";
+const STATE_KEY = "storyline.demo.state.v2";
 const SEED_CREATED_AT = "2026-01-10T12:00:00.000Z";
 
 export type DemoState = DemoPersona & {
@@ -11,7 +11,7 @@ export type DemoState = DemoPersona & {
 };
 
 function emptyUsage() {
-  // Seed modest usage so demo progress bars show cool-blue fills.
+  // Seed modest usage so demo progress bars show primary fills.
   // brand_matches stays 0 — Free limit is 0 (Pro-gated).
   return {
     idea_runs: 2,
@@ -39,9 +39,9 @@ export function buildInitialState(key: PersonaKey = DEFAULT_PERSONA): DemoState 
 
 export function readPersonaKey(): PersonaKey {
   if (typeof window === "undefined") return DEFAULT_PERSONA;
-  return window.localStorage.getItem(PERSONA_KEY) === "jordan"
-    ? "jordan"
-    : "maya";
+  return window.localStorage.getItem(PERSONA_KEY) === "athlete"
+    ? "athlete"
+    : "creator";
 }
 
 export function writePersonaKey(key: PersonaKey) {

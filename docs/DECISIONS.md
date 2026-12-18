@@ -17,5 +17,6 @@
 - **Gating UI**: consistent `UpgradeCard` naming Pro $19/mo on Deals tabs 01/03 and Media kit editor; public `/kit/[handle]` only for Pro owners with confirmed + public kit.
 - **Referrals**: `/signup?ref=`; Account shows copyable link; `lib/referrals.ts` signup + idempotent conversion reward (free Pro month via `plan_source=referral` + `pro_until`).
 - **Waitlist**: landing + `/waitlist` forms; demo stores in localStorage; SQL `waitlist` insert-only from server.
-- **Metrics**: `lib/metrics.ts` formulas + `/admin/metrics` (demo: Maya `isAdmin`); events in demo localStorage.
+- **Metrics**: `lib/metrics.ts` formulas + `/admin/metrics` (demo: Demo Creator `isAdmin`); events in demo localStorage.
+- **Demo identity**: Sample personas are generic **Demo Creator** / **Demo Athlete** — no named influencer (Maya Moves removed).
 - **Support**: Pro priority support records locally / `support_requests` table; contact noted in README (`support@storyline.example`).

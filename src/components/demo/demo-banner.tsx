@@ -6,8 +6,9 @@ import { useDemo } from "./demo-provider";
 
 export function DemoBanner() {
   const { state, reset, switchTo } = useDemo();
-  const other = state.key === "maya" ? "jordan" : "maya";
-  const otherLabel = state.key === "maya" ? "Jordan (athlete)" : "Maya (creator)";
+  const other = state.key === "creator" ? "athlete" : "creator";
+  const otherLabel =
+    state.key === "creator" ? "Demo Athlete (Free)" : "Demo Creator (Pro)";
   return (
     <div className="border-b border-border bg-surface px-3 py-2 text-sm text-ink">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2">
@@ -35,7 +36,10 @@ export function DemoBanner() {
           >
             Reset
           </button>
-          <Link href="/" className="font-medium text-primary underline-offset-2 hover:text-primary-hover hover:underline">
+          <Link
+            href="/"
+            className="font-medium text-primary underline-offset-2 hover:text-primary-hover hover:underline"
+          >
             Exit
           </Link>
         </div>

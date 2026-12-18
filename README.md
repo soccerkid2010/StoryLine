@@ -13,7 +13,7 @@ pnpm dev
 
 Open http://localhost:3000 → **Try the demo, no sign-up**.
 
-Demo personas: **Maya Moves** (creator, Pro, admin) and **Jordan Reyes** (athlete, Free). Switch from the demo banner to see Pro gating.
+Demo personas: **Demo Creator** (Pro, admin) and **Demo Athlete** (Free). Switch from the demo banner to see Pro gating and athlete NIL notices.
 
 ## Plans
 
@@ -32,7 +32,7 @@ Priority support contact (no auto-send): **support@storyline.example**
 
 ## Palette
 
-Cream canvas and raised surfaces. **Cool blue** on CTAs, active nav, focus, selected chips, progress, and key icons. **Burgundy** on section labels, chips, dots, and tags — not large fills. 3D bezel / floating slabs kept (not the soft-blue + lavender from the v2 design section).
+Cream canvas and raised surfaces. **Platinum black** on CTAs, active nav, focus, selected chips, progress, and key icons. **Red** accents on section labels, chips, dots, and tags — not large fills. 3D bezel / floating slabs kept.
 
 ## Scripts
 

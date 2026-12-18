@@ -27,7 +27,7 @@ const FAQ = [
 
 export default function LandingPage() {
   const [audience, setAudience] = useState<"creators" | "athletes">("creators");
-  const example = audience === "creators" ? PERSONAS.maya : PERSONAS.jordan;
+  const example = audience === "creators" ? PERSONAS.creator : PERSONAS.athlete;
 
   return (
     <div className="perspective-floor min-h-dvh overflow-x-hidden">

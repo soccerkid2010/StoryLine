@@ -46,7 +46,7 @@ function MetricsInner() {
         <h1 className="text-2xl font-semibold">Not found</h1>
         <p className="mt-2 text-ink-muted">Admin metrics require an admin profile.</p>
         <p className="mt-2 text-sm text-ink-muted">
-          In demo, switch to Maya (admin) from the app banner, then reopen this page.
+          In demo, switch to Demo Creator (admin) from the app banner, then reopen this page.
         </p>
         <Link href="/dashboard" className="mt-4 inline-block text-primary">
           ← Dashboard

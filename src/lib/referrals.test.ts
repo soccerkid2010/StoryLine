@@ -6,7 +6,7 @@ import {
 
 const referrer = {
   id: "user-a",
-  referralCode: "maya1234",
+  referralCode: "creator1001",
   plan: "free" as const,
   planSource: null,
   proUntil: null,
@@ -17,7 +17,7 @@ describe("referrals", () => {
     const ok = createSignupReferral({
       referrer,
       referredId: "user-b",
-      code: "maya1234",
+      code: "creator1001",
       now: new Date("2026-03-01T00:00:00Z"),
     });
     expect(ok.ok).toBe(true);
@@ -26,7 +26,7 @@ describe("referrals", () => {
     const self = createSignupReferral({
       referrer,
       referredId: "user-a",
-      code: "maya1234",
+      code: "creator1001",
     });
     expect(self.ok).toBe(false);
   });
@@ -35,7 +35,7 @@ describe("referrals", () => {
     const created = createSignupReferral({
       referrer,
       referredId: "user-b",
-      code: "maya1234",
+      code: "creator1001",
       now: new Date("2026-03-01T00:00:00Z"),
     });
     expect(created.ok).toBe(true);
@@ -64,7 +64,7 @@ describe("referrals", () => {
     const created = createSignupReferral({
       referrer: { ...referrer, proUntil: "2026-05-01T00:00:00Z" },
       referredId: "user-c",
-      code: "maya1234",
+      code: "creator1001",
       now: new Date("2026-03-01T00:00:00Z"),
     });
     if (!created.ok) throw new Error("expected ok");
