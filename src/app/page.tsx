@@ -21,7 +21,7 @@ const FAQ = [
   },
   {
     q: "Do I need API keys to try it?",
-    a: "No. Demo mode runs on sample data with zero keys.",
+    a: "No. You can explore with built-in try-it data and zero keys.",
   },
 ];
 
@@ -66,7 +66,7 @@ export default function LandingPage() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/dashboard">
-                <Button size="lg">Try the demo, no sign-up</Button>
+                <Button size="lg">Try it free, no sign-up</Button>
               </Link>
               <Link href="/pricing">
                 <Button size="lg" variant="outline">

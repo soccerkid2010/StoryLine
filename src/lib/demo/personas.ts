@@ -56,7 +56,7 @@ export const PERSONAS: Record<PersonaKey, DemoPersona> = {
         snippet: "Generic feature about pitching with a clear one-liner.",
         type: "feature",
         likely_about_user: 0.82,
-        reason: "Handle and niche match sample bio.",
+        reason: "Handle and niche match the confirmed bio.",
         confirmed: true,
       },
       {

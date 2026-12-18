@@ -15,7 +15,7 @@ export function DemoBanner() {
         <div className="flex flex-wrap items-center gap-2">
           <AccentChip>
             <AccentDot className="!h-1 !w-1" />
-            Try Storyline · live sample
+            Try Storyline · live preview
           </AccentChip>
           <span className="font-normal text-ink-muted">
             Viewing {state.profile.fullName} (@{state.profile.handle})
