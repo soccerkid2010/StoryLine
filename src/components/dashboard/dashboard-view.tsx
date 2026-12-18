@@ -43,7 +43,7 @@ export function DashboardView() {
     <>
       <PageHeader
         eyebrow="Home"
-        title={`Hey, ${state.profile.fullName.split(" ")[0]}.`}
+        title={`Hey, @${state.profile.handle}.`}
         accent="Here's your next move."
         description="Story snapshot, usage, pipeline, and ideas — one place."
       />
