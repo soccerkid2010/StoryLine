@@ -232,7 +232,64 @@ alter table public.referrals enable row level security;
 alter table public.events enable row level security;
 alter table public.support_requests enable row level security;
 
-create policy profiles_self on public.profiles for all using (id = auth.uid()) with check (id = auth.uid());
+-- Profiles: users may read/update their own row, but never privilege columns.
+-- plan / is_admin / plan_source / pro_until / stripe_customer_id stay service-role only.
+create policy profiles_select_own on public.profiles
+  for select using (id = auth.uid());
+create policy profiles_update_own on public.profiles
+  for update using (id = auth.uid()) with check (id = auth.uid());
+
+revoke update on table public.profiles from authenticated, anon;
+grant select on table public.profiles to authenticated;
+grant update (
+  full_name,
+  handle,
+  user_type,
+  platform,
+  niche,
+  city,
+  sport,
+  position,
+  team,
+  class_year,
+  level,
+  is_minor,
+  guardian_email,
+  followers,
+  avg_views,
+  engagement_rate,
+  avatar_url,
+  referral_code,
+  referred_by,
+  onboarded_at
+) on table public.profiles to authenticated;
+
+create or replace function public.protect_profile_privileges()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  -- authenticated JWTs cannot change billing/admin fields (defense in depth).
+  if coalesce(auth.role(), '') = 'authenticated' then
+    if new.is_admin is distinct from old.is_admin
+      or new.plan is distinct from old.plan
+      or new.plan_source is distinct from old.plan_source
+      or new.pro_until is distinct from old.pro_until
+      or new.stripe_customer_id is distinct from old.stripe_customer_id then
+      raise exception 'Cannot modify privileged profile fields';
+    end if;
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists profiles_protect_privileges on public.profiles;
+create trigger profiles_protect_privileges
+  before update on public.profiles
+  for each row execute function public.protect_profile_privileges();
+
 create policy sources_self on public.sources for all using (user_id = auth.uid()) with check (user_id = auth.uid());
 create policy searches_self on public.source_searches for all using (user_id = auth.uid()) with check (user_id = auth.uid());
 create policy stories_self on public.stories for all using (user_id = auth.uid()) with check (user_id = auth.uid());
