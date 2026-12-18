@@ -27,12 +27,11 @@ export function BillingView() {
   const plan = ready ? effectivePlanFromProfile(state.profile) : "free";
   const features = PLAN_FEATURES[plan];
   const referralCode = state.profile.referralCode ?? state.profile.handle;
-  const referralLink = useMemo(() => {
-    if (typeof window === "undefined") {
-      return buildReferralLink("http://localhost:3000", referralCode);
-    }
-    return buildReferralLink(window.location.origin, referralCode);
-  }, [referralCode]);
+  // Stable SSR/client string — avoid window.origin hydration mismatch on 127.0.0.1 vs localhost.
+  const referralLink = useMemo(
+    () => buildReferralLink("http://localhost:3000", referralCode),
+    [referralCode],
+  );
 
   if (!ready) return <p className="text-ink-muted">Loading…</p>;
 
