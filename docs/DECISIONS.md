@@ -17,6 +17,6 @@
 - **Gating UI**: consistent `UpgradeCard` naming Pro $19/mo on Deals tabs 01/03 and Media kit editor; public `/kit/[handle]` only for Pro owners with confirmed + public kit.
 - **Referrals**: `/signup?ref=`; Account shows copyable link; `lib/referrals.ts` signup + idempotent conversion reward (free Pro month via `plan_source=referral` + `pro_until`).
 - **Waitlist**: landing + `/waitlist` forms; demo stores in localStorage; SQL `waitlist` insert-only from server.
-- **Metrics**: `lib/metrics.ts` formulas + `/admin/metrics` (Brightline is `isAdmin` in try-it mode); events in localStorage.
+- **Metrics**: `lib/metrics.ts` formulas remain for later live admin analytics. `/admin/metrics` is hidden (404) in the public try-it preview until real signed-in admins exist — sample metrics are not shown to Brightline or anyone else.
 - **Try-it identity**: Aspirational brand-style personas **Brightline** (@brightline) and **Home Court** (@homecourt) — not “Demo/Sample”, not Maya Moves, not real influencer lookalikes.
 - **Support**: Pro priority support records locally / `support_requests` table; contact noted in README (`support@storyline.example`).

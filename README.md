@@ -40,4 +40,4 @@ Cream canvas and raised surfaces. **Platinum black** on CTAs, active nav, focus,
 
 ## Production notes
 
-Copy `.env.example` → `.env.local`. Run `supabase/migrations/0001_init.sql`. Configure Google OAuth, Stripe (`STRIPE_PRICE_PRO` = $19/mo recurring), AI, and search keys as needed. Without keys the app stays in demo mode. Adult account holder required for billing. Admin metrics: `/admin/metrics` (requires `profiles.is_admin`).
+Copy `.env.example` → `.env.local`. Run `supabase/migrations/0001_init.sql`. Configure Google OAuth, Stripe (`STRIPE_PRICE_PRO` = $19/mo recurring), AI, and search keys as needed. Without keys the app stays in demo mode. Adult account holder required for billing. `/admin/metrics` stays unavailable in the public try-it preview until real signed-in admins exist.
