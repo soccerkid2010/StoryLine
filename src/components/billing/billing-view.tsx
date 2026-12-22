@@ -15,6 +15,7 @@ import {
   type UsageKind,
 } from "@/lib/plans";
 import { buildReferralLink } from "@/lib/referrals";
+import { safeGetItem, safeSetItem } from "@/lib/demo/safe-storage";
 
 const KINDS: UsageKind[] = ["idea_runs", "pitches", "find_me", "story_regens", "brand_matches"];
 
@@ -164,7 +165,7 @@ export function BillingView() {
                 size="sm"
                 onClick={() => {
                   if (!supportNote.trim()) return;
-                  const existing = window.localStorage.getItem("storyline.demo.support");
+                  const existing = safeGetItem("storyline.demo.support");
                   const list = existing ? JSON.parse(existing) : [];
                   list.unshift({
                     id: `sup-${Date.now()}`,
@@ -172,7 +173,7 @@ export function BillingView() {
                     note: supportNote.trim(),
                     createdAt: new Date().toISOString(),
                   });
-                  window.localStorage.setItem(
+                  safeSetItem(
                     "storyline.demo.support",
                     JSON.stringify(list.slice(0, 20)),
                   );

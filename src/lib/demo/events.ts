@@ -1,4 +1,5 @@
 import type { MetricEvent, MetricEventName } from "@/lib/metrics";
+import { safeGetItem, safeSetItem } from "@/lib/demo/safe-storage";
 
 const KEY = "storyline.demo.events";
 const WAITLIST_KEY = "storyline.demo.waitlist";
@@ -28,7 +29,7 @@ export function subscribeDemoEvents(listener: () => void) {
 function readJson<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;
   try {
-    const raw = window.localStorage.getItem(key);
+    const raw = safeGetItem(key);
     return raw ? (JSON.parse(raw) as T) : fallback;
   } catch {
     return fallback;
@@ -37,7 +38,7 @@ function readJson<T>(key: string, fallback: T): T {
 
 function writeJson(key: string, value: unknown) {
   if (typeof window === "undefined") return;
-  window.localStorage.setItem(key, JSON.stringify(value));
+  safeSetItem(key, JSON.stringify(value));
 }
 
 export function listDemoEvents(): MetricEvent[] {

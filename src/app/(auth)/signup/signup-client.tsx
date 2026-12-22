@@ -8,6 +8,7 @@ import { AccentChip } from "@/components/ui/accents";
 import { PERSONAS } from "@/lib/demo/personas";
 import { createSignupReferral } from "@/lib/referrals";
 import { trackDemoEvent } from "@/lib/demo/events";
+import { safeGetItem, safeSetItem } from "@/lib/demo/safe-storage";
 
 const REF_KEY = "storyline.demo.pending_ref";
 
@@ -29,12 +30,12 @@ export function SignupClient() {
       : null;
 
   if (ref && typeof window !== "undefined") {
-    window.localStorage.setItem(REF_KEY, ref);
+    safeSetItem(REF_KEY, ref);
   }
 
   function continueDemo() {
     if (ref && typeof window !== "undefined") {
-      window.localStorage.setItem(REF_KEY, ref);
+      safeSetItem(REF_KEY, ref);
     }
     if (referrer && typeof window !== "undefined") {
       const result = createSignupReferral({
@@ -49,9 +50,9 @@ export function SignupClient() {
         code: ref,
       });
       if (result.ok) {
-        const existing = window.localStorage.getItem("storyline.demo.referrals");
+        const existing = safeGetItem("storyline.demo.referrals");
         const list = existing ? JSON.parse(existing) : [];
-        window.localStorage.setItem(
+        safeSetItem(
           "storyline.demo.referrals",
           JSON.stringify([result.referral, ...list].slice(0, 50)),
         );
